@@ -165,6 +165,7 @@ from hhd_core.tts_studio import register_tts_routes
 from hhd_core.shop_crawler import register_shop_crawler_routes
 from hhd_core.prompt_rewriter import register_prompt_rewriter_routes
 from hhd_core.diagnostics import register_diagnostics_routes
+from hhd_core.workflow_presets import register_workflow_preset_routes
 
 
 def _safe_filename(text: str, default: str = "HHD_Video") -> str:
@@ -3590,6 +3591,7 @@ def register_hhd_extensions(app: FastAPI) -> None:
     register_shop_crawler_routes(app)
     register_prompt_rewriter_routes(app)
     register_diagnostics_routes(app)
+    register_workflow_preset_routes(app)
     from hhd_core.char_hub import register_char_hub_routes
     register_char_hub_routes(app)
     from hhd_core.lipsync_studio import register_lipsync_routes
