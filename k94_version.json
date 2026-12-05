@@ -1,0 +1,10 @@
+{
+  "version": "4.6.2",
+  "released_at": "04/12/2026 09:30",
+  "title": "HHD Muse AI Studio Pro v4.6.2 - Bản Cập Nhật & Vá Lỗi Chính Hãng K94 Media",
+  "changelog": [
+    "Thêm nút ☑ Chọn tất cả và 🗑 Xóa đã chọn (1 hoặc nhiều dự án) ngay trên thanh Quản Lý Dự Án Voice → Video & Slide",
+    "Giữ nguyên đầy đủ bộ 3 lớp bảo vệ Proxy, nút 🧹 Xoá Cache / 🍪 Xoá Cookie / 🌐 Kiểm Proxy và Prompt Master 3 lớp"
+  ],
+  "default_manifest_url": "https://github.com/huynhhuude-bot/k94-muse-updates/releases/latest/download/k94_update_manifest.json"
+}

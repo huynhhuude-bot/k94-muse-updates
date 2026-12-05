@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 270" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="240" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#0b253a"/>
+      <stop offset="100%" stop-color="#062c2b"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="40" y1="30" x2="200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="60" y1="50" x2="180" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="240" height="270" rx="18" fill="url(#bgGrad)"/>
+  <rect x="6" y="6" width="228" height="258" rx="14" stroke="url(#goldGrad)" stroke-opacity="0.38" stroke-width="1.5"/>
+
+  <!-- 4 góc khung ngắm máy quay điện ảnh (Cinema Viewfinder) -->
+  <path d="M22 40 V24 H38" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M218 40 V24 H202" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 204 V220 H38" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M218 204 V220 H202" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Chỉ báo REC góc trên -->
+  <circle cx="48" cy="33" r="4" fill="#ef4444"/>
+  <text x="57" y="37" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="800" letter-spacing="1">CASTING</text>
+
+  <!-- Silhouette Chân Dung Diễn Viên -->
+  <circle cx="120" cy="96" r="34" fill="url(#cyanGrad)" fill-opacity="0.2" stroke="url(#cyanGrad)" stroke-width="2.2"/>
+  <path d="M62 192 C62 156 88 140 120 140 C152 140 178 156 178 192" fill="url(#cyanGrad)" fill-opacity="0.16" stroke="url(#cyanGrad)" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Huy hiệu Máy Quay Phim Vàng Góc Phải -->
+  <g transform="translate(142, 146)">
+    <rect x="0" y="6" width="42" height="30" rx="7" fill="url(#goldGrad)"/>
+    <polygon points="43,14 56,7 56,35 43,28" fill="url(#goldGrad)"/>
+    <circle cx="14" cy="21" r="6" fill="#0f172a"/>
+    <circle cx="29" cy="21" r="4.5" fill="#0f172a"/>
+  </g>
+
+  <text x="120" y="244" text-anchor="middle" fill="#fde68a" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.6">CHÂN DUNG DIỄN VIÊN</text>
+</svg>

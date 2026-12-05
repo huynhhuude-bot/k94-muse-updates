@@ -1,0 +1,61 @@
+{
+  "manifest_version": 3,
+  "name": "HHD Muse - Tự Hút Ảnh Sàn & Tự Đăng TikTok Studio",
+  "version": "4.5.0",
+  "description": "Cầu nối chính hãng K94 Media: Tự hút Album ảnh Full-HD Shopee/TikTok Shop & Tự nạp Video + Ảnh bìa + Caption đăng thẳng lên TikTok Studio.",
+  "permissions": [
+    "tabs",
+    "alarms",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "https://shopee.vn/*",
+    "https://*.shopee.vn/*",
+    "https://www.tiktok.com/*",
+    "https://*.tiktok.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://shopee.vn/*",
+        "https://*.shopee.vn/*",
+        "https://www.tiktok.com/*",
+        "https://*.tiktok.com/*"
+      ],
+      "js": [
+        "page_hook.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://shopee.vn/*",
+        "https://*.shopee.vn/*",
+        "https://www.tiktok.com/*",
+        "https://*.tiktok.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://www.tiktok.com/tiktokstudio/*",
+        "https://*.tiktok.com/tiktokstudio/*",
+        "https://www.tiktok.com/creator-center/*",
+        "https://*.tiktok.com/creator-center/*"
+      ],
+      "js": [
+        "tiktok_studio.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}

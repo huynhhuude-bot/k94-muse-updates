@@ -1,0 +1,12 @@
+HƯỚNG DẪN GẮN / CẬP NHẬT TIỆN ÍCH CẦU NỐI HHD MUSE v4.2.0 (CHỈ 10 GIÂY)
+==================================================================================
+1. Trên trình duyệt Chrome / Edge / Cốc Cốc ĐANG MỞ SẴN của anh, gõ lên thanh địa chỉ:
+      chrome://extensions
+2. Bật công tắc [Chế độ dành cho nhà phát triển] (Developer mode) ở góc trên bên phải.
+3. Nếu lần đầu cài: Bấm [Tải tiện ích đã giải nén] (Load unpacked) -> Chọn thư mục:
+      H:\HHD Muse\Tien_Ich_Chrome_HHD_Muse
+   Nếu đã cài bản trước: Chỉ cần bấm nút [🔄 Tải lại] trên thẻ Tiện ích HHD Muse!
+
+TÍNH NĂNG TỰ ĐỘNG:
+- Tự hút 10+ Ảnh gốc Full-HD + Giá + Mô tả từ Shopee & TikTok Shop về HHD Muse.
+- Tự bơm Video MP4 + Ảnh Bìa + Caption + Hashtag + Nhãn AI thẳng lên TikTok Studio!

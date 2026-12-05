@@ -1,0 +1,36 @@
+:root {
+  --hhd-focus: #38bdf8;
+  --hhd-danger: #ef4444;
+  --hhd-motion-fast: 180ms;
+}
+
+.skip-link {
+  position: fixed;
+  left: 12px;
+  top: 8px;
+  z-index: 10000;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: #0b1118;
+  background: #f8fafc;
+  transform: translateY(-160%);
+}
+
+.skip-link:focus { transform: translateY(0); }
+
+:where(button, a, input, select, textarea, [role="button"]):focus-visible {
+  outline: 3px solid var(--hhd-focus) !important;
+  outline-offset: 2px;
+}
+
+:where(button, [role="button"]):not(:disabled) { cursor: pointer; }
+.icon-btn { min-width: 32px; min-height: 32px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

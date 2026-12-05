@@ -1,0 +1,753 @@
+/* ==========================================================================
+ * HHD Muse AI Studio Pro v4.0-dev - Virtual Film Studio Styles (K94 Media)
+ * ========================================================================== */
+
+.hhd-dev-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  color: #fde68a;
+  background: linear-gradient(135deg, rgba(217, 119, 6, 0.28), rgba(180, 83, 9, 0.2));
+  border: 1px solid rgba(251, 191, 36, 0.55);
+  box-shadow: 0 0 10px rgba(245, 158, 11, 0.2);
+}
+
+/* Studio Department Tabs */
+.studio-dept-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+  margin-bottom: 12px;
+  padding: 5px;
+  background: rgba(9, 14, 23, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 11px;
+}
+
+.studio-dept-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 10px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  text-align: center;
+}
+
+.studio-dept-btn:hover {
+  color: #f8fafc;
+  background: rgba(30, 41, 59, 0.65);
+}
+
+.studio-dept-btn.active {
+  color: #ffffff;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.3), rgba(2, 132, 199, 0.28));
+  border-color: rgba(52, 211, 153, 0.6);
+  box-shadow: 0 2px 10px rgba(16, 185, 129, 0.22);
+}
+
+.studio-dept-btn .dept-cnt {
+  font-size: 10.5px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.75);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.studio-dept-pane.hidden {
+  display: none !important;
+}
+
+/* Visual Lookbook Style Cards */
+#view-style-bank .hhd-style-grid {
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  max-height: 350px;
+  gap: 11px;
+}
+
+.studio-lookbook-card {
+  position: relative;
+  padding: 0 !important;
+  overflow: hidden;
+  border-radius: 11px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.85);
+  cursor: pointer;
+  transition: all 0.16s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.studio-lookbook-card:hover {
+  border-color: rgba(56, 189, 248, 0.65);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+.studio-lookbook-card.selected {
+  border: 1.5px solid #10b981;
+  background: linear-gradient(160deg, rgba(16, 185, 129, 0.16), rgba(15, 23, 42, 0.92));
+  box-shadow: 0 0 16px rgba(16, 185, 129, 0.28);
+}
+
+.studio-lookbook-banner {
+  position: relative;
+  height: 78px;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 6px 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.studio-lookbook-banner img.lookbook-thumb {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  transition: transform 0.25s ease;
+}
+
+.studio-lookbook-card:hover .studio-lookbook-banner img.lookbook-thumb {
+  transform: scale(1.05);
+}
+
+.studio-lookbook-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(9, 13, 22, 0.88) 0%, rgba(9, 13, 22, 0.2) 60%, rgba(9, 13, 22, 0.35) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.studio-banner-top {
+  position: absolute;
+  top: 6px;
+  left: 8px;
+  right: 8px;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+}
+
+.studio-pin-btn {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(9, 14, 23, 0.7);
+  color: #94a3b8;
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-size: 11px;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.studio-pin-btn.pinned {
+  color: #facc15;
+  border-color: rgba(250, 204, 21, 0.55);
+  background: rgba(161, 98, 7, 0.35);
+}
+
+.studio-lens-badge {
+  position: relative;
+  z-index: 2;
+  font-size: 10px;
+  font-weight: 700;
+  color: #e2e8f0;
+  background: rgba(9, 14, 23, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 4px;
+  padding: 1px 6px;
+  max-width: 155px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.studio-swatch-dots {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  gap: 3px;
+}
+
+.studio-swatch-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.studio-lookbook-body {
+  padding: 9px 11px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.studio-lookbook-body h4 {
+  margin: 0;
+  font-size: 13px;
+  color: #f8fafc;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 6px;
+  line-height: 1.3;
+}
+
+.studio-lookbook-body p {
+  margin: 0;
+  font-size: 11px;
+  color: #94a3b8;
+  line-height: 1.38;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 4-Pillar Inspector Subtabs */
+.studio-rig-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 8px 0 10px;
+}
+
+.studio-rig-tab {
+  flex: 1;
+  min-width: 112px;
+  padding: 7px 8px;
+  border-radius: 7px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.65);
+  color: #cbd5e1;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.14s ease;
+}
+
+.studio-rig-tab.active {
+  background: rgba(14, 165, 233, 0.22);
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+
+.studio-rig-pane.hidden {
+  display: none !important;
+}
+
+.studio-chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 5px 0 9px;
+}
+
+.studio-preset-chip {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  background: rgba(15, 23, 42, 0.8);
+  color: #bae6fd;
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+
+.studio-preset-chip:hover {
+  background: rgba(14, 165, 233, 0.28);
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+
+.studio-preset-chip.gold {
+  border-color: rgba(251, 191, 36, 0.35);
+  color: #fde68a;
+}
+
+.studio-preset-chip.gold:hover {
+  background: rgba(217, 119, 6, 0.28);
+  border-color: #fbbf24;
+}
+
+/* Set Bank Cards */
+.studio-set-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+  gap: 10px;
+  max-height: 340px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.studio-set-card {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.82);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.studio-set-card:hover {
+  border-color: rgba(56, 189, 248, 0.5);
+}
+
+.studio-set-card.checked {
+  border: 1.5px solid #38bdf8;
+  background: linear-gradient(145deg, rgba(14, 165, 233, 0.16), rgba(15, 23, 42, 0.9));
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.2);
+}
+
+.studio-set-top {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+
+.studio-set-thumb {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+/* Active Studio Monitor Bar on Right Pane */
+.studio-monitor-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 9px 11px;
+  margin-bottom: 12px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.11), rgba(14, 165, 233, 0.09));
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  font-size: 11.5px;
+}
+
+.studio-mon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(9, 14, 23, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+.studio-mon-badge b {
+  color: #34d399;
+}
+
+/* Wardrobe inline row inside Character Card */
+.studio-char-wardrobe {
+  margin-top: 4px;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.studio-char-wardrobe select {
+  height: 24px;
+  padding: 1px 6px;
+  font-size: 10.5px;
+  border-radius: 5px;
+  background: rgba(9, 14, 23, 0.85);
+  color: #fde68a;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  flex: 1;
+  min-width: 0;
+}
+
+.studio-mini-icon-btn {
+  padding: 2px 6px;
+  font-size: 10.5px;
+  border-radius: 5px;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  background: rgba(14, 165, 233, 0.16);
+  color: #7dd3fc;
+  cursor: pointer;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.studio-mini-icon-btn:hover {
+  background: rgba(14, 165, 233, 0.34);
+  color: #fff;
+}
+
+/* Cloner Modal Dropzone */
+.studio-dropzone {
+  border: 1.5px dashed rgba(56, 189, 248, 0.5);
+  border-radius: 10px;
+  padding: 18px 14px;
+  text-align: center;
+  background: rgba(15, 23, 42, 0.65);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.studio-dropzone:hover,
+.studio-dropzone.dragover {
+  border-color: #34d399;
+  background: rgba(16, 185, 129, 0.1);
+}
+
+/* ==========================================================================
+ * Giai Đoạn 2 & 3: Visual Storyboard Cards, 3-View Sheet & Cross-Tab Pickers
+ * ========================================================================== */
+
+.studio-sb-mode-switch {
+  display: inline-flex;
+  gap: 4px;
+  padding: 2px;
+  background: rgba(9, 14, 23, 0.8);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 7px;
+}
+
+.studio-sb-mode-switch .studio-mini-icon-btn {
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+}
+
+.studio-sb-mode-switch .studio-mini-icon-btn.active {
+  background: rgba(16, 185, 129, 0.28);
+  color: #6ee7b7;
+}
+
+.studio-sb-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 410px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.studio-sb-card {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.86);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  transition: border-color 0.15s ease;
+}
+
+.studio-sb-card:hover {
+  border-color: rgba(56, 189, 248, 0.55);
+}
+
+.studio-sb-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.studio-sb-num {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 800;
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.studio-sb-meta-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.studio-sb-meta-row select {
+  height: 29px;
+  padding: 2px 7px;
+  font-size: 11.5px;
+  border-radius: 6px;
+}
+
+.studio-sb-actors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+}
+
+.studio-sb-actor-pill {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(9, 14, 23, 0.7);
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.studio-sb-actor-pill.on {
+  border-color: #fbbf24;
+  background: rgba(217, 119, 6, 0.22);
+  color: #fde68a;
+}
+
+.studio-sb-beats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.studio-sb-beats input {
+  height: 28px;
+  font-size: 11.5px;
+  padding: 3px 7px;
+}
+
+.studio-set-chk-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  background: rgba(15, 23, 42, 0.8);
+  font-size: 11.5px;
+  color: #bae6fd;
+  cursor: pointer;
+}
+
+.studio-set-chk-pill input {
+  width: auto;
+  height: auto;
+  margin: 0;
+}
+
+/* ==========================================================================
+ * Studio Pro Context Menu (Chuột Phải Phim Trường & Toàn App) + Lightbox
+ * ========================================================================== */
+
+.hhd-ctx-menu {
+  position: fixed;
+  z-index: 99999;
+  min-width: 248px;
+  max-width: 320px;
+  padding: 6px;
+  border-radius: 12px;
+  background: rgba(11, 17, 28, 0.96);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(56, 189, 248, 0.42);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.68), 0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+  user-select: none;
+  animation: hhdCtxFadeIn 0.11s ease-out;
+}
+
+@keyframes hhdCtxFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(-3px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.hhd-ctx-header {
+  padding: 6px 10px 7px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.hhd-ctx-header-badge {
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(16, 185, 129, 0.2);
+  color: #34d399;
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  flex-shrink: 0;
+}
+
+.hhd-ctx-header-title {
+  font-size: 12px;
+  font-weight: 800;
+  color: #f8fafc;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hhd-ctx-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 10px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #e2e8f0;
+  font-size: 12.2px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.1s ease, color 0.1s ease;
+}
+
+.hhd-ctx-item:hover:not(:disabled) {
+  background: linear-gradient(90deg, rgba(14, 165, 233, 0.26), rgba(16, 185, 129, 0.18));
+  color: #ffffff;
+}
+
+.hhd-ctx-item:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.hhd-ctx-item.is-accent {
+  color: #fde68a;
+}
+
+.hhd-ctx-item.is-accent:hover:not(:disabled) {
+  background: rgba(217, 119, 6, 0.28);
+  color: #fef08a;
+}
+
+.hhd-ctx-item.is-danger {
+  color: #fca5a5;
+}
+
+.hhd-ctx-item.is-danger:hover:not(:disabled) {
+  background: rgba(220, 38, 38, 0.28);
+  color: #fecaca;
+}
+
+.hhd-ctx-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.hhd-ctx-ico {
+  width: 18px;
+  text-align: center;
+  flex-shrink: 0;
+  font-size: 13px;
+}
+
+.hhd-ctx-kbd {
+  font-size: 10px;
+  color: #64748b;
+  font-family: Consolas, monospace;
+  flex-shrink: 0;
+}
+
+.hhd-ctx-sep {
+  height: 1px;
+  margin: 4px 6px;
+  background: rgba(148, 163, 184, 0.16);
+}
+
+/* Highlight card currently targeted by right-click */
+.hhd-ctx-active-target {
+  outline: 2px solid #38bdf8 !important;
+  outline-offset: 1px;
+}
+
+/* Studio Inspector / Lightbox Dialog */
+.hhd-studio-modal-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 720px) {
+  .hhd-studio-modal-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hhd-studio-lightbox-media {
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #06090f;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.hhd-studio-kv {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(9, 14, 23, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  margin-bottom: 7px;
+}
+
+.hhd-studio-kv small {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #38bdf8;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.hhd-studio-kv div {
+  font-size: 12px;
+  color: #e2e8f0;
+  line-height: 1.45;
+  word-break: break-word;
+}

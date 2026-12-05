@@ -1,0 +1,101 @@
+================================================================================
+       BẢNG HƯỚNG DẪN SỬ DỤNG CHI TIẾT - HHD MUSE AI STUDIO PRO (v4.5.0)
+          ĐƠN VỊ PHÁT HÀNH: CÔNG TY TRUYỀN THÔNG K94 · ZALO: 0983 339 397
+                  MÃ BẢN QUYỀN: HHD-K94-VIP-LIFETIME (VĨNH VIỄN)
+================================================================================
+
+MẸO XEM CẨM NANG ĐẸP & DỄ TRA CỨU NHẤT:
+  - Bấm nút "📖 Bảng HDSD Chi Tiết" màu vàng ngay trên thanh menu trái của Tool
+    (có sẵn thanh tìm kiếm từ khóa tức thì, nút In/Xuất PDF & nút Mở Slide Giới Thiệu),
+    hoặc mở trực tiếp file "BANG_HDSD_CHI_TIET_K94.html" và "SLIDE_GIOI_THIEU_HHD_MUSE.html".
+
+--------------------------------------------------------------------------------
+PHẦN 1: QUY TRÌNH 3 BƯỚC BẮT ĐẦU NHANH (CHO NGƯỜI MỚI 100%)
+--------------------------------------------------------------------------------
+[Bước 1] MỞ TOOL:
+  -> Nhấp đúp biểu tượng "HHD Muse AI Studio Pro - K94 Media" ngoài Desktop
+     (hoặc chạy file "Cai_Dat_Ra_Man_Hinh_Desktop.bat" để tự tạo icon Desktop và khởi động).
+
+[Bước 2] NẠP TÀI KHOẢN MUSE (Tab "♙ Tài khoản"):
+  -> Cách 1 (Nhanh nhất): Bấm "🍪 Thêm Bằng Cookie / Nhập File Hàng Loạt" -> Chọn
+     file .TXT định dạng email|pass|2fa|cookie| hoặc tên|cookie|proxy -> Bấm Thêm.
+  -> Cách 2 (Tự hút Cookie): Bấm "🌐 Đăng Nhập Thủ Công (Mở Trình Duyệt & Tự Hút Cookie)"
+     -> Đăng nhập muse.ai -> Tool tự lưu cookie hatch_sess và chạy ẩn 100% dưới nền!
+
+[Bước 3] CHỌN ĐÚNG XƯỞNG SẢN XUẤT THEO NHU CẦU:
+  -> Làm Phim Khóa Mặt Diễn Viên 100%: Vào "👥 Kho Nhân Vật" tạo ảnh 5 góc điện ảnh
+     rồi qua "◧ Tạo video" bấm "✨ Tự Gắn Ảnh Kho NV Vào Task Chờ"!
+  -> Làm Video Bán Hàng Shopee / TikTok Shop: Vào "🛍 Video Affiliate".
+  -> Làm Phim / Truyện từ Giọng Đọc (.MP3) hoặc Văn Bản: Vào "🎙 Voice → Video & Slide".
+  -> Làm Phim Ngắn Tự Động từ 1 Ý Tưởng / Link đối thủ: Vào "⚡ Auto-Movie 1-Click".
+
+--------------------------------------------------------------------------------
+PHẦN 2: ĐIỂM MỚI ĐỘT PHÁ TRÊN BẢN CẬP NHẬT v4.5.0
+--------------------------------------------------------------------------------
+1. [👥 KHO NHÂN VẬT - TỰ TẠO ẢNH 5 GÓC ĐIỆN ẢNH]:
+   - Bộ khung 5 góc chuẩn Turnaround Model Sheet:
+     + Góc 1: Chính diện nửa người (Waist-up portrait - bắt rõ nét mắt, sống mũi, nụ cười).
+     + Góc 2: Nửa khuôn mặt bên trái (Left 3/4 angle - chi tiết gò má và quai hàm trái).
+     + Góc 3: Nửa khuôn mặt bên phải (Right 3/4 angle - chi tiết gò má và quai hàm phải).
+     + Góc 4: Toàn thân chính diện (Full-body front - vóc dáng, trang phục, giày dép).
+     + Góc 5: Toàn thân sau lưng (Full-body back - kiểu tóc sau gáy, dáng áo váy phía sau).
+   - Chỉ cần nạp 1 ảnh chân dung rõ mặt ban đầu -> Bấm "✨ Tự Tạo Ảnh 5 Góc Điện Ảnh".
+   - Nút "✨ Tự Gắn Ảnh Kho NV Vào Task Chờ" trên Hàng đợi video nạp ảnh 5 góc vào
+     toàn bộ các phân cảnh, giúp camera xoay chuyển không bao giờ bị đổi mặt nhân vật!
+
+2. [LIMIT HẠN MỨC VIDEO HOÀN TẤT / NGÀY - DAILY QUOTA]:
+   - Tự động đếm số video thành công hôm nay của từng nick Muse.
+   - Bật giới hạn (Mặc định 25 video/ngày hoặc chọn 10, 15, 20, 30, 50, 100 hoặc Không giới hạn).
+   - Đủ chỉ tiêu video trong ngày -> Nick tự động nghỉ đến 00:00 hôm sau, hệ thống tự
+     xoay tua sang nick khác chạy tiếp -> Bảo vệ nick bất tử, chống quét spam 100%!
+
+3. [🧪 KIẾN TRÚC KÉP ĐỘC LẬP: Ổ H: (5173) & Ổ I: (5273)]:
+   - Bản Gốc Ổ H: Port 5173, lưu tại data/outputs.
+   - Phim Trường Thử Nghiệm Ổ I: Port 5273, tài khoản riêng, lưu tại I:\HHD_PhimTruong_XuatMedia\Videos.
+   - Hai studio chạy song song mượt mà trên 1 máy tính, không trùng cổng mạng, không đè dữ liệu.
+
+4. [🤖 AI AUTO-REWRITE PROMPT KHI MUSE TỪ CHỐI]:
+   - Khi prompt dính từ khóa nhạy cảm bị Muse từ chối, AI (Gemini 3 Flash, Gemini 3.1 Pro, GPT-4o-mini)
+     tự động viết lại theo ngôn ngữ điện ảnh an toàn mà vẫn giữ nguyên 100% cốt truyện và nhân vật!
+   - Tự động gửi lại tối đa 3 lần, đảm bảo video hoàn thành 100% không bị nghẽn hàng đợi.
+
+5. [🚀 BỘ CÀI ĐẶT DESKTOP & CẬP NHẬT OTA KÝ SỐ ED25519]:
+   - File "Cai_Dat_Ra_Man_Hinh_Desktop.bat" gỡ chặn Windows SmartScreen trong 0.2 giây và tạo icon Desktop.
+   - File "Cap_Nhat_Va_Loi_K94.bat" tự động tải bản vá .k94patch từ GitHub K94 Media, xác thực
+     chữ ký số Ed25519, nâng cấp mượt mà giữ nguyên 100% bản quyền, tài khoản và dự án.
+
+--------------------------------------------------------------------------------
+PHẦN 3: BẢNG TRA CỨU CÁC TAB SẢN XUẤT CHÍNH
+--------------------------------------------------------------------------------
+1. [🛍 Video Affiliate] - CÀO ĐA SÀN 0 CHẠM, LÊN KỊCH BẢN & ĐĂNG TIKTOK STUDIO:
+   - Hút ảnh gốc Full-HD Shopee/TikTok Shop, tự khử viền Sale và cấm chữ Trung Quốc.
+   - 6 công thức kịch bản triệu view, duyệt trước câu Hook 3s, khóa giọng TTS Việt 100%.
+   - Xuất gói 3 file (01_Video + 02_Ảnh_Bìa + 03_Caption) và tự đẩy lên TikTok Studio trên Chrome!
+
+2. [🎙 Voice → Video & Slide] - TTS 1-CLICK + COMBO 3 CHẾ ĐỘ + I2V + PHỤ ĐỀ PRO:
+   - Tạo giọng đọc AI từ truyện chữ (Edge Neural miễn phí / Gemini / 9Router).
+   - 3 chế độ: Ảnh Slide Turbo (2x2 Grid) · Hybrid Pro (Hook + Cao trào quay Video) ·
+     Full Video Muse, kèm nút I2V biến ảnh bất kỳ thành Video & 6 Preset Phụ đề Pro.
+
+3. [⚡ Auto-Movie 1-Click] - LÀM PHIM TỰ ĐỘNG TRỌN GÓI 4 BƯỚC:
+   - Tự viết kịch bản -> Tự vẽ ảnh nhân vật Muse -> Tự quay nối cảnh -> Tự ghép xuất MP4 dài.
+
+4. [◧ Tạo video] & [▧ Tạo ảnh] - ĐA LUỒNG TỐC ĐỘ CAO & NỐI CHUỖI FRAME CUỐI:
+   - Chạy độc lập đa luồng hoặc Nối chuỗi Frame cuối; nút đỏ "Xóa tất cả đã chọn" dọn
+     sạch đồng thời khỏi Hàng đợi + Thư viện + Ổ đĩa 1-Click.
+
+5. [🎬 Single Chat] & [+ Chạy theo set]:
+   - Single Chat giữ 100% mạch nhớ trong 1 phòng chat Muse; Chạy theo Set treo 10–30 tập qua đêm.
+
+6. [✂ Xưởng Hậu Kỳ] & [🕵️ Clone & Chuyển Kiếp]:
+   - Ghép nối thứ tự, Lặp video theo giờ, Ghép khớp 100% Audio, Cắt đầu/cuối hàng loạt,
+     và Clone phụ đề kênh đối thủ sang chuỗi Prompt Muse 10s.
+
+7. [⚙ Cài đặt] & [🚀 HHD Muse Pro & API]:
+   - Cài đặt Hạn mức video/ngày, Auto Rewrite, Pool 5-50 Key Gemini / Cổng 9Router,
+     Anti-Ban Jitter, Smart Auto-Failover, Báo Telegram, Dọn file đệm (_clip_cache)
+     và mở cổng Local REST API 8765.
+
+================================================================================
+HỖ TRỢ KỸ THUẬT 24/7: CÔNG TY TRUYỀN THÔNG K94 - HOTLINE / ZALO: 0983 339 397
+================================================================================

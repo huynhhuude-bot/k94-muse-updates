@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảng Hướng Dẫn Sử Dụng Chi Tiết | HHD Muse AI Studio Pro v4.5.0 - K94 Media</title>
+  <style>
+    :root {
+      --bg: #080d14;
+      --card: #101926;
+      --card-alt: #152233;
+      --line: rgba(148, 163, 184, 0.18);
+      --emerald: #10b981;
+      --emerald-light: #34d399;
+      --gold: #d4af37;
+      --gold-bright: #facc15;
+      --sky: #38bdf8;
+      --rose: #fb7185;
+      --purple: #c084fc;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Be Vietnam Pro", "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      padding-bottom: 64px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(8, 13, 20, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1.5px solid rgba(212, 175, 55, 0.45);
+      padding: 13px 26px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      object-fit: cover;
+    }
+    .brand h1 {
+      font-size: 17.5px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .ver-pill {
+      background: rgba(2, 132, 199, 0.25);
+      border: 1px solid rgba(56, 189, 248, 0.5);
+      color: #7dd3fc;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .ver-pill.gold {
+      background: rgba(245, 158, 11, 0.25);
+      border-color: rgba(250, 204, 21, 0.5);
+      color: #fde68a;
+    }
+    .brand small {
+      display: block;
+      color: var(--sky);
+      font-weight: 700;
+      font-size: 12px;
+      margin-top: 2px;
+    }
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .search-box {
+      background: #0d1520;
+      border: 1px solid rgba(56, 189, 248, 0.42);
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      min-width: 285px;
+      outline: none;
+    }
+    .search-box:focus {
+      border-color: var(--gold-bright);
+      box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.18);
+    }
+    .btn-print {
+      background: linear-gradient(135deg, var(--emerald), #059669);
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+    .hero {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(212, 175, 55, 0.09)), var(--card);
+      border: 1.5px solid rgba(212, 175, 55, 0.55);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .hero h2 {
+      font-size: 23px;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .hero p { color: #cbd5e1; font-size: 14px; max-width: 840px; }
+    .hotline-box {
+      background: rgba(8, 13, 20, 0.88);
+      border: 1px solid var(--gold);
+      border-radius: 12px;
+      padding: 12px 18px;
+      text-align: right;
+    }
+    .hotline-box strong { color: var(--gold-bright); font-size: 16px; display: block; }
+    .hotline-box span { color: var(--emerald-light); font-size: 12px; font-weight: 700; }
+
+    .new-banner {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.15), rgba(225, 29, 72, 0.14)), #0f172a;
+      border: 1.5px solid rgba(251, 191, 36, 0.55);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+    .new-banner h3 {
+      font-size: 15.5px;
+      color: #fde68a;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .new-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px;
+      font-size: 13px;
+      color: #e2e8f0;
+    }
+    .new-item {
+      background: rgba(8, 13, 20, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .new-item b { color: #6ee7b7; display: block; margin-bottom: 3px; }
+
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 26px;
+      padding: 10px 12px;
+      background: rgba(16, 25, 38, 0.88);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    .quick-nav a {
+      text-decoration: none;
+      color: #cbd5e1;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+    .quick-nav a:hover {
+      color: #fff;
+      border-color: var(--gold-bright);
+      background: rgba(2, 132, 199, 0.25);
+    }
+    .quick-nav a.hot {
+      border-color: rgba(251, 191, 36, 0.65);
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(225, 29, 72, 0.22));
+      color: #fef08a;
+    }
+
+    .section-block {
+      margin-bottom: 34px;
+      scroll-margin-top: 84px;
+    }
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--gold-bright);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+    }
+    .step-badge {
+      background: linear-gradient(135deg, #0284c7, var(--emerald));
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+    .step-badge.hot {
+      background: linear-gradient(135deg, #f59e0b, #e11d48);
+    }
+    .step-badge.purple {
+      background: linear-gradient(135deg, #8b5cf6, #d946ef);
+    }
+
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow-x: auto;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 780px;
+    }
+    th {
+      background: #162436;
+      color: #7dd3fc;
+      font-size: 13.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 12px 14px;
+      border-bottom: 1.5px solid rgba(56, 189, 248, 0.35);
+      text-align: left;
+    }
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line);
+      font-size: 13.5px;
+      vertical-align: top;
+    }
+    tr:nth-child(even) { background: rgba(15, 23, 42, 0.45); }
+    tr:hover { background: rgba(2, 132, 199, 0.08); }
+
+    .tab-pill {
+      display: inline-block;
+      background: rgba(14, 165, 233, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #38bdf8;
+      font-weight: 800;
+      font-size: 12.5px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .tab-pill.gold {
+      background: rgba(245, 158, 11, 0.15);
+      border-color: rgba(250, 204, 21, 0.4);
+      color: #facc15;
+    }
+    .tab-pill.rose {
+      background: rgba(225, 29, 72, 0.15);
+      border-color: rgba(251, 113, 133, 0.4);
+      color: #fb7185;
+    }
+    .tab-pill.sky {
+      background: rgba(2, 132, 199, 0.15);
+      border-color: rgba(56, 189, 248, 0.4);
+      color: #38bdf8;
+    }
+    .tab-pill.purple {
+      background: rgba(192, 132, 252, 0.15);
+      border-color: rgba(192, 132, 252, 0.4);
+      color: #c084fc;
+    }
+
+    ol.steps {
+      padding-left: 18px;
+      margin: 0;
+    }
+    ol.steps li { margin-bottom: 6px; }
+    ol.steps li:last-child { margin-bottom: 0; }
+
+    td.tip {
+      color: #e2e8f0;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    code {
+      background: rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      color: #34d399;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-family: Consolas, monospace;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <img src="static/k94_logo.png" onerror="this.src='k94_logo.png'" alt="K94 Media">
+    <div>
+      <h1>HHD MUSE AI STUDIO PRO <span class="ver-pill gold">v4.5.0 MỚI NHẤT</span> <span class="ver-pill">VIP VĨNH VIỄN</span></h1>
+      <small>CÔNG TY TRUYỀN THÔNG K94 · PHÁT HÀNH ĐỘC QUYỀN</small>
+    </div>
+  </div>
+  <div class="top-actions">
+    <input type="text" id="guide-search" class="search-box" placeholder="🔍 Nhập từ khóa cần tìm (VD: 5 góc, hạn mức, cookie, affiliate, proxy...)" autofocus>
+    <button class="btn-print" onclick="window.print()">🖨 In / Xuất PDF</button>
+  </div>
+</header>
+
+<div class="container">
+  <div class="hero">
+    <div>
+      <h2>Cẩm Nang Vận Hành Toàn Diện Từ A – Z (Bản Mới Nhất v4.5.0)</h2>
+      <p>Hướng dẫn thực chiến chi tiết cho cả người mới bắt đầu lẫn xưởng sản xuất video chuyên nghiệp: từ <b>Kho Nhân Vật &amp; Tự Tạo Ảnh 5 Góc Điện Ảnh</b>, <b>Bảo Vệ Nick với Hạn Mức Video Hoàn Tất / Ngày</b>, <b>Phim Trường Độc Lập Ổ I: (5273) Song Song Bản Gốc Ổ H: (5173)</b>, đến <b>Video Affiliate Shopee &amp; TikTok Shop Tự Đăng</b>, <b>Xưởng Voice → Video 60 phút</b> và <b>Auto Rewrite Prompt AI</b>.</p>
+    </div>
+    <div class="hotline-box">
+      <strong>📞 Hotline / Zalo: 0983 339 397</strong>
+      <span>● Mã bản quyền: HHD-K94-VIP-LIFETIME</span>
+    </div>
+  </div>
+
+  <div class="new-banner">
+    <h3>🔥 TỔNG HỢP ĐIỂM MỚI ĐỘT PHÁ TRÊN BẢN CẬP NHẬT v4.5.0</h3>
+    <div class="new-grid">
+      <div class="new-item">
+        <b>👥 1. Kho Nhân Vật &amp; Tự Tạo Ảnh 5 Góc Điện Ảnh</b>
+        Tạo bộ Model Sheet 5 góc chuẩn (Chính diện nửa người, Nửa mặt trái, Nửa mặt phải, Toàn thân trước, Toàn thân sau lưng) từ 1 ảnh chân dung gốc, giữ đồng nhất 100% diện mạo và trang phục; nút gán nhanh vào Task chờ 1-click.
+      </div>
+      <div class="new-item">
+        <b>LIMIT 2. Hạn Mức Video Hoàn Tất / Ngày (Daily Quota)</b>
+        Đếm tự động số video hoàn thành hôm nay của từng nick, bật giới hạn (mặc định 25 video hoặc chọn 10, 15, 20, 30, 50, 100); đủ mốc tự cho nick nghỉ tới 00:00 và tự động xoay tua sang nick khác để chống spam &amp; giữ nick bất tử.
+      </div>
+      <div class="new-item">
+        <b>🧪 3. Phim Trường Độc Lập (Ổ I: · Port 5273) vs Bản Gốc (Ổ H: · Port 5173)</b>
+        Tách biệt hoàn toàn 2 môi trường làm việc độc lập, không trùng cổng mạng, tài khoản Muse riêng biệt và kho xuất media riêng biệt <code>I:\HHD_PhimTruong_XuatMedia\Videos</code> không lo đè dữ liệu.
+      </div>
+      <div class="new-item">
+        <b>🤖 4. AI Tự Động Viết Lại Prompt Khi Muse Báo Từ Chối</b>
+        Tích hợp Gemini 3 Flash / 3.1 Pro / GPT-4o-mini diễn đạt lại câu lệnh an toàn mà vẫn giữ 100% cốt truyện, nhân vật và bối cảnh (thử lại tối đa 3 lần).
+      </div>
+      <div class="new-item">
+        <b>🚀 5. Bộ Cài Đặt Tự Động &amp; Cập Nhật Ký Số Ed25519</b>
+        File <code>Cai_Dat_Ra_Man_Hinh_Desktop.bat</code> mở khóa SmartScreen 0.2s và tạo phím tắt Desktop; cập nhật bản vá chính hãng 1-Click qua GitHub OTA an toàn 100%.
+      </div>
+    </div>
+  </div>
+
+  <nav class="quick-nav">
+    <a href="#phan-1">🚀 Phần 1: Bắt Đầu Trong 3 Phút</a>
+    <a href="#phan-2">🧭 Phần 2: Tra Cứu 18 Tab Chức Năng</a>
+    <a href="#phan-3" class="hot">👥 Phần 3: Kho Nhân Vật &amp; Tạo Ảnh 5 Góc (MỚI v4.5.0)</a>
+    <a href="#phan-4">🛍 Phần 4: Video Affiliate &amp; Tự Đăng TikTok</a>
+    <a href="#phan-5">🎙 Phần 5: Xưởng Voice, Giọng AI &amp; Phụ Đề Pro</a>
+    <a href="#phan-6">✂ Phần 6: Hậu Kỳ, Clone &amp; Chuyển Kiếp</a>
+    <a href="#phan-7" class="hot">⚙ Phần 7: Cài Đặt, Hạn Mức Nick &amp; Cập Nhật OTA v4.5.0</a>
+    <a href="#phan-8">🛠 Phần 8: Cookie &amp; Xử Lý Nhanh Sự Cố</a>
+  </nav>
+
+  <!-- PHẦN 1: BẮT ĐẦU NHANH TRONG 3 PHÚT -->
+  <div class="section-block" id="phan-1">
+    <div class="section-title"><span class="step-badge">PHẦN 1</span> QUY TRÌNH 3 BƯỚC BẮT ĐẦU NHANH (CHO NGƯỜI MỚI 100%)</div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:90px;">Bước</th>
+            <th style="width:215px;">Việc cần làm</th>
+            <th>Thao tác cụ thể trên màn hình</th>
+            <th style="width:255px;">Kết quả nhận được</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Bước 1</b></td>
+            <td><b>Mở phần mềm</b></td>
+            <td>Nhấp đúp biểu tượng <b>HHD Muse AI Studio Pro - K94 Media</b> ngoài màn hình Desktop (hoặc chạy file <code>HHD Muse Studio.exe</code>).</td>
+            <td>Mở giao diện Studio chính, hiển thị trạng thái bản quyền trên góc phải và sẵn sàng vận hành ngay.</td>
+          </tr>
+          <tr>
+            <td><b>Bước 2</b></td>
+            <td><b>Nạp Tài Khoản Muse</b><br><span class="tab-pill">♙ Tài khoản</span></td>
+            <td>
+              <ol class="steps">
+                <li>Vào menu trái <b>♙ Tài khoản</b>, chọn 1 trong 2 cách:</li>
+                <li><b>Cách 1 — Nạp Cookie / File mua sẵn siêu tốc:</b> Bấm <b>🍪 Thêm Bằng Cookie / Nhập File Hàng Loạt</b> ➔ Dán cookie lẻ hoặc chọn <b>📄 Thêm hàng loạt từ file cookie</b> (nhận tự động mọi định dạng <code>email|pass|2fa|cookie|</code>, <code>tên|cookie|proxy</code>, JSON).</li>
+                <li><b>Cách 2 — Tự đăng nhập trình duyệt:</b> Bấm <b>🌐 Đăng Nhập Thủ Công (Mở Trình Duyệt &amp; Tự Hút Cookie)</b> ➔ Đăng nhập tài khoản <b>muse.ai</b> ➔ Tool tự bắt cookie <code>hatch_sess</code>, lưu an toàn và tự đóng trình duyệt!</li>
+              </ol>
+            </td>
+            <td>Dàn tài khoản báo <b>Sẵn sàng</b>. Khi quay video/ảnh, trình duyệt chạy ngầm 100% dưới nền, không chiếm chuột hay màn hình làm việc.</td>
+          </tr>
+          <tr>
+            <td><b>Bước 3</b></td>
+            <td><b>Chọn Đúng Xưởng Sản Xuất Theo Nhu Cầu</b></td>
+            <td>
+              <ol class="steps">
+                <li><b>Làm Phim Chuẩn Điện Ảnh Khóa Mặt Diễn Viên:</b> Vào <b>👥 Kho Nhân Vật</b> ➔ Tạo ảnh 5 góc điện ảnh ➔ Vào <b>◧ Tạo video</b> hoặc <b>🎬 Single Chat</b> bấm <b>Tự Gắn Ảnh Kho NV Vào Task Chờ</b>!</li>
+                <li><b>Làm Video Bán Hàng Shopee / TikTok Shop:</b> Vào <b>🛍 Video Affiliate</b> ➔ Dán link sản phẩm ➔ Duyệt kịch bản ➔ Xuất gói Video + Ảnh bìa + Caption &amp; bấm <b>🚀 Đăng TikTok</b>!</li>
+                <li><b>Làm Phim / Truyện từ Giọng Đọc hoặc Văn Bản:</b> Vào <b>🎙 Voice → Video &amp; Slide</b> ➔ Chọn file MP3 hoặc tạo giọng AI 1-Click ➔ Chọn <b>Ảnh Slide / Hybrid Pro / Full Video</b> ➔ Bấm <b>⚡ Chạy Thẳng 1-Click</b>!</li>
+                <li><b>Làm Phim Ngắn Tự Động từ 1 Ý Tưởng:</b> Vào <b>⚡ Auto-Movie 1-Click</b> ➔ Nhập ý tưởng hoặc link đối thủ ➔ Bấm <b>⚡ Bắt đầu Sản Xuất Phim Trọn Gói</b>!</li>
+              </ol>
+            </td>
+            <td>Hệ thống tự chia tải qua dàn tài khoản Muse, đồng nhất nhân vật, lồng giọng + nhạc nền, đốt phụ đề chữ chạy và xuất file <b>MP4 Full HD</b> sắc nét!</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- PHẦN 2: BẢNG TRA CỨU TẤT CẢ CÁC TAB CHỨC NĂNG -->
+  <div class="section-block" id="phan-2">
+    <div class="section-title"><span class="step-badge">PHẦN 2</span> BẢNG TRA CỨU TỔNG QUAN TẤT CẢ CÁC TAB TRÊN THANH MENU TRÁI (18 TÍNH NĂNG)</div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:215px;">Tên Tab Menu</th>
+            <th style="width:215px;">Khi nào nên dùng?</th>
+            <th>Các bước thao tác chuẩn</th>
+            <th style="width:255px;">Mẹo hay thực chiến</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="tab-pill">◧ Tạo video</span><br><small style="color:#34d399;font-weight:700;">★ ĐA LUỒNG &amp; NỐI CHUỖI</small></td>
+            <td>Đã có sẵn danh sách Prompt muốn cho 5–10 nick chạy song song cực nhanh hoặc quay nối tiếp liền mạch từng khung hình cuối.</td>
+            <td>
+              <ol class="steps">
+                <li>Chọn phương thức: <b>⚡ Chạy Độc Lập Đa Luồng</b> hoặc <b>🔗 Tạo Video Nối Chuỗi (Frame Cuối)</b>.</li>
+                <li>Chọn khung hình (<code>9:16</code> / <code>16:9</code>), số luồng và <b>Khóa Phong Cách</b>.</li>
+                <li>Dán danh sách prompt ➔ <b>＋ Thêm vào hàng đợi</b> ➔ <b>▶ Bắt đầu chạy</b>.</li>
+              </ol>
+            </td>
+            <td class="tip">Dùng nút <b>☑ Chọn Hoàn tất</b> / <b>☑ Chọn Lỗi</b> + nút đỏ <b>🗑 Xóa tất cả video đã chọn</b> trên thanh công cụ để dọn gọn cả Hàng đợi lẫn ổ cứng khi cần.</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill">+ Chạy theo set</span></td>
+            <td>Sản xuất công nghiệp hàng chục Tập phim cùng lúc (<code>Tap_01</code>, <code>Tap_02</code>...), mỗi tập tự lưu vào 1 thư mục riêng.</td>
+            <td>Nhập tên Set + dán bộ prompt của tập đó ➔ <b>Thêm set vào danh sách</b> ➔ Tích chọn các Set bên phải ➔ <b>Chạy các set đã chọn</b>.</td>
+            <td class="tip">Lý tưởng để treo máy qua đêm chạy 10–30 tập phim một lượt, sáng dậy mỗi tập đã nằm gọn trong folder riêng!</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill">🎬 Single Chat</span></td>
+            <td>Làm phim nhiều cảnh cần giữ <b>100% mạch nhớ bối cảnh &amp; nhân vật trong đúng 1 phòng chat Muse duy nhất</b>.</td>
+            <td>Bấm <b>＋ Tạo thư mục phim mới</b> ➔ Tải lên ảnh nhân vật / bối cảnh gốc (tối đa 7 ảnh) ➔ Dán danh sách cảnh ➔ <b>＋ Nạp vào hàng đợi nối đoạn</b> ➔ <b>▶ Chạy phim</b>.</td>
+            <td class="tip">Nên gán cố định <b>1 tài khoản khỏe + Proxy riêng</b> cho mỗi dự án Single Chat để mạch phim dài 20–50 cảnh đồng nhất tuyệt đối.</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill gold">⚡ Auto-Movie 1-Click</span></td>
+            <td>Sản xuất trọn gói 1 bộ phim hoàn chỉnh chỉ từ <b>1 câu ý tưởng ngắn</b> hoặc <b>link YouTube/TikTok đối thủ</b>.</td>
+            <td>Đặt tên tập phim + Nhập cốt truyện (hoặc link video đối thủ) ➔ Chọn số cảnh (<code>2–30 cảnh</code>), tỷ lệ khung hình, <b>Style Lock</b> &amp; Nhân vật ➔ Bấm <b>⚡ Bắt đầu Sản Xuất Phim Trọn Gói</b>.</td>
+            <td class="tip">Nếu còn 1 cảnh cuối đang chờ lâu, bạn vẫn bấm được <b>🎞 Ghép ngay X cảnh đã xong thành MP4</b> bất kỳ lúc nào!</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill sky">🎙 Voice → Video &amp; Slide</span><br><small style="color:#f472b6;font-weight:700;">★ TTS AI + HYBRID + PHỤ ĐỀ</small></td>
+            <td>Biến <b>truyện chữ</b> hoặc file <b>Giọng đọc (<code>.MP3/.WAV/.M4A</code> dài 1–60+ phút)</b> thành phim chuyển động thật, Hybrid hoặc Slide khớp khít từng câu nói.</td>
+            <td>Chọn file Voice (hoặc tạo giọng đọc AI từ chữ ngay trong khung <b>🗣 TTS 1-Click</b>) ➔ Chọn chế độ <b>Ảnh Slide / Hybrid Pro / Full Video</b> ➔ Chọn mẫu <b>Phụ Đề Pro</b> ➔ Bấm <b>⚡ Chạy Thẳng 1-Click</b>!</td>
+            <td class="tip">Xem hướng dẫn chuyên sâu về I2V từng cảnh &amp; Xưởng Phụ Đề Karaoke tại <b>Phần 5</b> bên dưới.</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill purple">🎤 MV Ca Sĩ &amp; Nhép Môi GPU</span></td>
+            <td>Tạo video nhân vật, ca sĩ hoặc MC nhép môi chân thật theo file bài hát hoặc thuyết minh âm thanh.</td>
+            <td>Tải lên 1 ảnh/video nhân vật làm gương mặt đại diện ➔ Chọn file âm thanh <code>.MP3</code> / <code>.WAV</code> ➔ Chọn độ phân giải và model nhép môi ➔ Bấm Render.</td>
+            <td class="tip">Nên dùng ảnh chụp chính diện rõ khẩu hình miệng và khuôn mặt để AI bắt điểm nhép môi tự nhiên nhất.</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill rose">🛍 Video Affiliate</span><br><small style="color:#fbbf24;font-weight:800;">★ CÀO ĐA SÀN + ĐĂNG TIKTOK</small></td>
+            <td>Xây kênh bán hàng <b>TikTok Shop &amp; Shopee Affiliate</b> từ A → Z: tự hút ảnh gốc Full-HD, lên kịch bản KOL/POV, lồng TTS + Nhạc nền + Phụ đề &amp; đẩy thẳng lên TikTok Studio.</td>
+            <td>
+              <ol class="steps">
+                <li>Dán 1–10 link Shopee / TikTok Shop bấm <b>🔍 Đọc Link</b> (hoặc <b>⚡ Hút Từ Tab Chrome Đang Mở</b>).</li>
+                <li>Chọn Công thức kịch bản, Mẫu KOL, Giọng đọc TTS Việt &amp; Nhạc nền bên cột trái; bấm <b>✨ Lên Kịch Bản Trước</b> để sửa lời thoại &amp; gán góc ảnh.</li>
+                <li>Bấm nút số 3 xuất trọn gói 3 File ➔ Bấm <b>🚀 Đăng TikTok</b> đẩy thẳng sang TikTok Studio trên Chrome!</li>
+              </ol>
+            </td>
+            <td class="tip">Xem hướng dẫn chi tiết trọn bộ 6 bước kiếm tiền Affiliate tại <b>Phần 4</b> bên dưới!</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill">✨ Tạo kịch bản</span></td>
+            <td>Dùng AI (Gemini / OpenAI / 9Router) sáng tác kịch bản mới từ chủ đề, chia phân cảnh 10s chuẩn điện ảnh Muse AI.</td>
+            <td>Chọn Model AI ➔ Nhập chủ đề / cốt truyện ➔ Bấm tạo chuỗi Prompt ➔ Đẩy thẳng sang tab <b>◧ Tạo video</b> hoặc <b>🎬 Single Chat</b>.</td>
+            <td class="tip">Kết hợp sẵn dàn <b>Gemini Key Pool</b> ở Cài đặt nên viết kịch bản hàng trăm cảnh liên tục không lo lỗi giới hạn 429.</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill sky">🎬 Phim Trường &amp; Nhân Vật</span></td>
+            <td>Chọn trong <b>74+ Style triệu view</b>, quản lý kho bối cảnh và phối cảnh sân khấu cho phim.</td>
+            <td>Nhấp chọn Style chủ đạo (chuột phải để Sửa / Ghim / Nhân bản) ➔ Tải ảnh bối cảnh vào thư viện ➔ Soạn cảnh theo mốc giây <code>0–10s</code>.</td>
+            <td class="tip">Có thể kết hợp phong cách phim trường với nhân vật trong Kho Nhân Vật để tạo bối cảnh đồng nhất.</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill gold">👥 Kho Nhân Vật</span><br><small style="color:#fde68a;font-weight:800;">★ TỰ TẠO ẢNH 5 GÓC v4.5.0</small></td>
+            <td>Tạo và quản lý ngân hàng nhân vật/KOL với tính năng <b>Tự Tạo Ảnh 5 Góc Điện Ảnh</b> (Turnaround Model Sheet) để khóa đồng nhất ngoại hình 100%.</td>
+            <td>Tải ảnh chân dung rõ mặt ➔ Nhập tên nhân vật ➔ Bấm <b>✨ Tự Tạo Ảnh 5 Góc Điện Ảnh</b> ➔ Bấm <b>Gán vào Task Chờ</b> trên Hàng đợi video.</td>
+            <td class="tip">Xem hướng dẫn chi tiết quy trình tạo và ứng dụng ảnh 5 góc tại <b>Phần 3</b> ngay bên dưới!</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill purple">🕵️ Clone &amp; Chuyển Kiếp</span></td>
+            <td>Phân tích video mẫu của đối thủ trên TikTok/Douyin/YouTube, tách phụ đề SRT và chuyển kiếp thành kịch bản Muse AI mới.</td>
+            <td>Dán link video đối thủ hoặc nạp file phụ đề <code>.SRT</code> ➔ Chọn phong cách chuyển kiếp ➔ Bấm <b>⚡ Chuyển SRT → Chuỗi Prompt Muse 10s</b> ➔ Đẩy vào Hàng đợi.</td>
+            <td class="tip">Có thể tích chọn <i>Dùng AI viết lại độc bản</i> để biến nội dung đối thủ thành kịch bản độc nhất không lo vi phạm bản quyền.</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill">▧ Tạo ảnh</span></td>
+            <td>Tạo ảnh chân dung mẫu KOL/nhân vật mới, ảnh bối cảnh hoặc Storyboard 2x2 độ nét cao trên Muse.</td>
+            <td>Nhập mỗi dòng 1 mô tả ảnh ➔ <b>＋ Thêm vào hàng đợi</b> ➔ <b>▶ Bắt đầu chạy</b>.</td>
+            <td class="tip">Bạn có thể dùng chính tab này để vẽ 1 gương mặt KOL Việt Nam độc quyền rồi nạp vào Kho Nhân Vật để làm ảnh 5 góc!</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill sky">✂ Xưởng Hậu Kỳ</span></td>
+            <td>Ghép nối nhiều clip, lặp video nhiều giờ, khớp 100% độ dài Audio, cắt đầu/cuối hàng loạt không cần mở Premiere hay CapCut.</td>
+            <td>Chọn 1 trong các công cụ trên thanh ngang ➔ Nạp Video / Audio ➔ Bấm xuất MP4.</td>
+            <td class="tip">Tra cứu bảng hướng dẫn các công cụ hậu kỳ tại <b>Phần 6</b> bên dưới!</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill">♙ Tài khoản</span> · <span class="tab-pill">🌐 Proxy</span> · <span class="tab-pill">▣ Thư viện</span> · <span class="tab-pill">≡ Nhật ký</span></td>
+            <td>Quản lý dàn nick Muse, kiểm tra trạng thái cookie, gán Proxy chống cấm IP, xem lại kho thành phẩm và tra cứu lịch sử chạy.</td>
+            <td>Dùng <b>🔎 Kiểm Tra Tất Cả</b> kiểm tra Cookie sống, <b>📤 Xuất Cookie Sống</b> để sao lưu và gán Proxy tương ứng cho từng tài khoản.</td>
+            <td class="tip">Xem bảng thông số chuẩn bảo vệ tài khoản tại <b>Phần 7</b>.</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill gold">⚙ Cài đặt</span><br><small style="color:#fbbf24;font-weight:700;">★ DAILY QUOTA &amp; REWRITE</small></td>
+            <td>Cấu hình hạn mức video hoàn tất/ngày cho từng nick Muse, tự động viết lại prompt khi Muse từ chối, thiết lập dàn Gemini Key Pool và dọn file tạm.</td>
+            <td>Bật <b>☑ Hạn mức video trong 1 ngày của các Nick</b> (mặc định 25 video), chọn Model AI Auto Rewrite (Gemini 3 Flash / 3.1 Pro) và lưu cài đặt.</td>
+            <td class="tip">Xem chi tiết thiết lập tại <b>Phần 7</b> bên dưới!</td>
+          </tr>
+          <tr>
+            <td><span class="tab-pill">🚀 HHD Muse Pro &amp; API</span></td>
+            <td>Mở giao diện <b>Engine số 2</b> (hỗ trợ gắn thẻ <code>@Image1</code>, <code>@Video1</code>, <code>@Audio1</code> đa tầng &amp; cổng API <code>http://127.0.0.1:8765/v1</code>).</td>
+            <td>Bấm nút màu xanh ngọc <b>🚀 HHD Muse Pro &amp; API</b> ở cuối menu trái để mở bảng điều khiển Pro Engine song song.</td>
+            <td class="tip">Kết nối tự động với các phần mềm khác trong hệ sinh thái K94 như <i>HHD Capcut, HHD Edit</i>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- PHẦN 3 (MỚI v4.5.0): KHO NHÂN VẬT & TỰ TẠO ẢNH 5 GÓC ĐIỆN ẢNH -->
+  <div class="section-block" id="phan-3">
+    <div class="section-title"><span class="step-badge hot">PHẦN 3 · MỚI v4.5.0</span> HƯỚNG DẪN CHI TIẾT "👥 KHO NHÂN VẬT" &amp; TỰ TẠO ẢNH 5 GÓC ĐIỆN ẢNH</div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:230px;">Hạng Mục / Tính Năng</th>
+            <th style="width:250px;">Ý Nghĩa Điện Ảnh</th>
+            <th>Thao Tác Thực Hiện Chi Tiết</th>
+            <th style="width:260px;">Bí Quyết Giữ Nhân Vật Bất Biến 100%</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Bộ Khung 5 Góc Điện Ảnh (Turnaround Model Sheet)</b></td>
+            <td>Cung cấp đầy đủ thông tin không gian 3D của nhân vật để Muse AI không bao giờ bị méo mó, biến dạng hay đổi mặt khi quay các góc khác nhau.</td>
+            <td>
+              Bộ ảnh được AI tự động chia làm 5 khung hình chuẩn điện ảnh:<br>
+              • <b>Góc 1 — Chính diện nửa người (Front waist-up):</b> Bắt trọn thần thái, ánh mắt, nụ cười và chi tiết trang phục ngực/vai.<br>
+              • <b>Góc 2 — Nửa khuôn mặt bên trái (Left half-face):</b> Bắt đường viền gò má, sống mũi và tóc mai bên trái.<br>
+              • <b>Góc 3 — Nửa khuôn mặt bên phải (Right half-face):</b> Bắt đường viền gò má, cằm và tóc mai bên phải.<br>
+              • <b>Góc 4 — Toàn thân chính diện (Full-body front):</b> Xác định tỷ lệ chiều cao, vóc dáng, form váy/quần và giày dép.<br>
+              • <b>Góc 5 — Toàn thân sau lưng (Full-body back):</b> Xác định kiểu tóc sau gáy, form áo váy phía sau khi nhân vật quay lưng bước đi.
+            </td>
+            <td class="tip">Khi Muse AI có đủ cả góc chính diện, 2 góc nghiêng và toàn thân trước/sau, camera chuyển động xoay quanh nhân vật sẽ mượt mà tuyệt đối không bị nhảy nét mặt!</td>
+          </tr>
+          <tr>
+            <td><b>Quy Trình Tạo Ảnh 5 Góc Chỉ Từ 1 Ảnh Chân Dung</b></td>
+            <td>Chỉ cần 1 bức ảnh chụp rõ mặt ban đầu (ảnh thật hoặc ảnh AI tạo), hệ thống tự sinh trọn vẹn 5 góc đồng nhất.</td>
+            <td>
+              <ol class="steps">
+                <li>Vào tab <b>👥 Kho Nhân Vật</b> trên menu trái.</li>
+                <li>Bấm <b>＋ Thêm Nhân Vật Mới</b> ➔ Tải ảnh chân dung rõ mặt lên (ảnh chụp thẳng, ánh sáng đều).</li>
+                <li>Đặt tên cho nhân vật (VD: <i>Thu_Ha_KOL</i>, <i>Chu_Tich_Nam</i>...).</li>
+                <li>Bấm nút vàng nổi bật: <b>✨ Tự Tạo Ảnh 5 Góc Điện Ảnh</b> (hệ thống tự động nhận diện và <b>giữ nguyên 100% phong cách ảnh gốc</b>: 2D Chibi, Anime, 3D Blindbox, Đất sét Claymation, Tranh cát hay Người thật... Bạn cũng có thể chọn cụ thể tại ô <i>🎨 Phong Cách Nhân Vật</i>).</li>
+                <li>Hệ thống AI tự phân tích và render ra bức ảnh Turnaround Model Sheet 5 góc chuẩn studio.</li>
+              </ol>
+            </td>
+            <td class="tip"><b>Đặc biệt:</b> Đưa vào ảnh phong cách gì (2D Chibi hoạt hình, Anime, 3D Blindbox, Đất sét, hay Người thật...) thì hệ thống tự động giữ nguyên đúng 100% phong cách, chất liệu, nét vẽ và tỷ lệ của nhân vật gốc, không bị biến thành người thật!</td>
+          </tr>
+          <tr>
+            <td><b>Ứng Dụng Ảnh 5 Góc Vào Hàng Đợi &amp; Single Chat</b></td>
+            <td>Đồng bộ nhân vật vào các cảnh quay video thực tế để giữ tính liên tục của mạch phim.</td>
+            <td>
+              • <b>Cách 1 (Gán nhanh vào Task Chờ):</b> Tại tab <b>◧ Tạo video</b>, trên thanh công cụ Hàng đợi bấm nút xanh dương <b>✨ Tự Gắn Ảnh Kho NV Vào Task Chờ</b> ➔ Chọn nhân vật ➔ Toàn bộ task chờ sẽ tự động nạp ảnh tham chiếu 5 góc!<br>
+              • <b>Cách 2 (Single Chat):</b> Tải ảnh 5 góc vào ô ảnh tham chiếu gốc của phòng chat ➔ Bối cảnh và nhân vật sẽ đồng nhất từ cảnh 1 đến cảnh 50.
+            </td>
+            <td class="tip">Trong câu prompt mô tả cảnh, bạn chỉ cần tập trung miêu tả hành động và cảm xúc (VD: <i>người phụ nữ đang bước vào quán cafe, vẻ mặt ngạc nhiên...</i>), không cần miêu tả lại quần áo hay màu tóc vì ảnh 5 góc đã khóa chặt 100%!</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- PHẦN 4: VIDEO AFFILIATE & TỰ ĐĂNG TIKTOK -->
+  <div class="section-block" id="phan-4">
+    <div class="section-title"><span class="step-badge">PHẦN 4</span> HƯỚNG DẪN CHI TIẾT TAB "🛍 VIDEO AFFILIATE" &amp; TỰ ĐĂNG TIKTOK STUDIO</div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:225px;">Bước Thực Hiện</th>
+            <th style="width:265px;">Tính Năng &amp; Ý Nghĩa</th>
+            <th>Thao Tác Chi Tiết Từng Bước (Cầm Tay Chỉ Việc)</th>
+            <th style="width:255px;">Bí Quyết Ra Đơn &amp; An Toàn Kênh</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Bước 0 (1 lần duy nhất)</b><br><span class="tab-pill">Gắn Tiện Ích Chrome</span></td>
+            <td>Cầu nối tự động giữa trình duyệt Chrome và HHD Muse để hút ảnh gốc Full-HD &amp; tự động bơm Video sang TikTok Studio.</td>
+            <td>
+              <ol class="steps">
+                <li>Bấm nút xanh lá <b>🧩 Gắn Tiện Ích Tự Hút Ảnh</b> bên cột trái.</li>
+                <li>Trên Chrome, mở tab: <code>chrome://extensions</code> ➔ Bật góc phải <b>Developer mode</b>.</li>
+                <li>Bấm <b>Load unpacked</b> ➔ Chọn thư mục <code>Tien_Ich_Chrome_HHD_Muse</code> trong thư mục phần mềm.</li>
+              </ol>
+            </td>
+            <td class="tip">Sau này mỗi khi mở link Shopee / TikTok Shop, tiện ích sẽ tự động nhận diện và gửi ảnh về HHD Muse chỉ trong 0.5 giây!</td>
+          </tr>
+          <tr>
+            <td><b>Bước 1: Cào Sản Phẩm</b><br><span class="tab-pill gold">Hút Ảnh Gốc Full-HD</span></td>
+            <td>Lấy trọn bộ ảnh sạch của sản phẩm, tự cắt viền quảng cáo và cấm chữ Trung Quốc cho hàng quốc tế xuyên biên giới.</td>
+            <td>
+              <ol class="steps">
+                <li>Dán 1–10 link sản phẩm Shopee / TikTok Shop vào ô số 1 ➔ Bấm <b>🔍 Đọc Link</b>.</li>
+                <li>Hoặc mở sẵn sản phẩm trên Chrome bấm nút <b>⚡ Hút Từ Tab Chrome Đang Mở</b>.</li>
+                <li>Chọn 3–5 tấm ảnh rõ đẹp nhất của sản phẩm; dán thêm Link Affiliate rút gọn nếu có.</li>
+              </ol>
+            </td>
+            <td class="tip">Nút <b>🧼 Khử viền Sale / Đã khử Trung</b> sẽ tự động bật màu xanh đối với link xuyên biên giới để bảo vệ video không bị dính chữ lạ!</td>
+          </tr>
+          <tr>
+            <td><b>Bước 2: Chọn Kịch Bản &amp; Duyệt Thoại</b><br><span class="tab-pill">KOL &amp; Hook 3s</span></td>
+            <td>Chọn mẫu người review và duyệt trước lời thoại tiếng Việt cùng ảnh gán cho từng cảnh quay.</td>
+            <td>
+              <ol class="steps">
+                <li>Chọn 1 trong 6 Công thức kịch bản (Review mở hộp, Nỗi đau -> Giải pháp, Top 3 lý do...).</li>
+                <li>Chọn mẫu KOL (hoặc lấy nhân vật từ <b>👥 Kho Nhân Vật</b> để đại diện kênh).</li>
+                <li>Bấm nút vàng <b>✨ Lên Kịch Bản Trước</b> trên sản phẩm để sửa lời thoại và gán ảnh góc cận cho từng cảnh.</li>
+              </ol>
+            </td>
+            <td class="tip">Câu Hook 3 giây đầu quyết định 80% người xem có ở lại hay lướt qua. Hãy chỉnh câu mở đầu thật ấn tượng và đánh đúng nỗi đau khách hàng!</td>
+          </tr>
+          <tr>
+            <td><b>Bước 3: Xuất 3 File &amp; Tự Đăng TikTok</b><br><span class="tab-pill rose">TikTok Studio</span></td>
+            <td>Tự động xuất <code>01_Video.mp4</code> + <code>02_Ảnh_Bìa.jpg</code> + <code>03_Caption.txt</code> và tự bơm lên TikTok Studio.</td>
+            <td>
+              <ol class="steps">
+                <li>Bấm nút xuất video trọn gói ➔ Hệ thống tự quay, lồng tiếng TTS, ghép nhạc nền Auto-Ducking và phụ đề Karaoke.</li>
+                <li>Bấm nút đỏ hồng <b>🚀 Đăng TikTok</b> ➔ Chọn Profile Chrome của kênh TikTok.</li>
+                <li>Tool tự động điền sẵn video, ảnh bìa, caption, hashtag và bật nhãn <b>Nội dung do AI tạo (AIGC)</b>!</li>
+              </ol>
+            </td>
+            <td class="tip">Khuyên dùng chế độ <i>Điền sẵn 99% chờ gắn Sản phẩm Giỏ hàng</i> để bạn bấm gắn Giỏ hàng TikTok Shop trong 5 giây rồi bấm Đăng ngay!</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- PHẦN 5: XƯỞNG VOICE, GIỌNG AI & PHỤ ĐỀ PRO -->
+  <div class="section-block" id="phan-5">
+    <div class="section-title"><span class="step-badge">PHẦN 5</span> HƯỚNG DẪN CHI TIẾT "🎙 VOICE → VIDEO &amp; SLIDE" (COMBO 3 CHẾ ĐỘ + I2V)</div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:230px;">Chế Độ / Công Cụ</th>
+            <th style="width:230px;">Phù Hợp Với Thể Loại Gì?</th>
+            <th>Cách Thao Tác Chuẩn</th>
+            <th style="width:260px;">Ưu Điểm Nổi Bật</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>🖼 Ảnh Slide Turbo (2x2 Grid)</b></td>
+            <td>Truyện dài 15–60 phút, tin tức tổng hợp, video podcast kiến thức cần tốc độ render siêu tốc.</td>
+            <td>Chọn file Voice (hoặc nhập truyện vào ô TTS) ➔ Chọn chế độ <b>Ảnh Slide Turbo</b> ➔ Bấm <b>⚡ Chạy Thẳng 1-Click</b>.</td>
+            <td>Tốc độ sản xuất nhanh gấp 4 lần nhờ công nghệ ghép lưới 2x2 thông minh, khớp khít từng mốc giây của giọng đọc.</td>
+          </tr>
+          <tr>
+            <td><b>⚡ Chế Độ Hybrid Pro</b></td>
+            <td>Video kể chuyện, review phim, drama cao trào cần tối ưu chi phí mà vẫn giữ chân người xem tốt nhất.</td>
+            <td>Chọn chế độ <b>Hybrid Pro</b> ➔ Hệ thống tự động quay Video chuyển động thật ở cảnh Hook mở đầu và các đoạn cao trào, các đoạn còn lại chạy Slide ảnh nghệ thuật.</td>
+            <td>Cân bằng hoàn hảo giữa chất lượng điện ảnh lôi cuốn và tốc độ xuất video tiết kiệm tài nguyên tài khoản.</td>
+          </tr>
+          <tr>
+            <td><b>🎬 Full Video Muse 100%</b></td>
+            <td>Phim ngắn điện ảnh, clip quảng cáo chất lượng cao yêu cầu 100% các cảnh đều là video chuyển động sống động.</td>
+            <td>Chọn chế độ <b>Full Video</b> ➔ Hệ thống gửi toàn bộ phân cảnh cho dàn tài khoản Muse render thành video rồi tự nối lại.</td>
+            <td>Chất lượng hình ảnh Full HD điện ảnh đỉnh cao, kết hợp camera chuyển động đa chiều chân thực.</td>
+          </tr>
+          <tr>
+            <td><b>🎥 Tính Năng I2V 1-Click</b></td>
+            <td>Muốn biến một bức ảnh slide tĩnh bất kỳ trong bài thành video chuyển động thật ngay lập tức.</td>
+            <td>Trên bảng phân cảnh, nhấp vào nút <b>🎥 I2V</b> của cảnh cần chuyển ➔ Muse tự lấy chính ảnh đó làm First-Frame quay thành Video 10s.</td>
+            <td>Chủ động nâng cấp các cảnh quan trọng thành video thật mà không cần phải render lại toàn bộ dự án từ đầu.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- PHẦN 6: HẬU KỲ, CLONE & CHUYỂN KIẾP -->
+  <div class="section-block" id="phan-6">
+    <div class="section-title"><span class="step-badge">PHẦN 6</span> 5 CÔNG CỤ XƯỞNG HẬU KỲ FFMPEG &amp; TAB CLONE CHUYỂN KIẾP</div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:230px;">Tên Công Cụ</th>
+            <th style="width:230px;">Đầu Vào Cần Thiết</th>
+            <th>Cách Thao Tác &amp; Thiết Lập</th>
+            <th>Hiệu Quả Thực Tế Mang Lại</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>🎞 1. Ghép nối video theo thứ tự</b></td>
+            <td>Từ 2 file video trở lên (từ máy tính hoặc Thư viện Muse).</td>
+            <td>Dùng nút <code>▲</code> / <code>▼</code> sắp xếp thứ tự cảnh ➔ Chọn tỷ lệ <code>9:16</code> hoặc <code>16:9</code> ➔ Bấm <b>🚀 Bắt đầu Ghép Nối Video</b>.</td>
+            <td>Nối các phân cảnh 10s rời thành 1 tập phim liền mạch đồng bộ chuẩn khung hình &amp; âm thanh Stereo.</td>
+          </tr>
+          <tr>
+            <td><b>🔁 2. Lặp video theo giờ</b></td>
+            <td>1 video ngắn (10s – 60s).</td>
+            <td>Chọn nhanh mốc thời lượng <code>5 phút</code>, <code>10 phút</code>, <code>30 phút</code>, <code>60 phút (1h)</code>, <code>180 phút (3h)</code> ➔ Bấm <b>🔁 Xuất Video Lặp</b>.</td>
+            <td>Sản xuất video nền nhạc Chill/Lofi, tụng kinh, mưa rơi, podcast dài hoặc treo livestream nhiều giờ cực nhanh.</td>
+          </tr>
+          <tr>
+            <td><b>🎵 3. Ghép khớp 100% Audio</b></td>
+            <td>1 hoặc nhiều video hình ảnh + 1 file âm thanh (<code>.MP3</code> / <code>.WAV</code> / <code>.M4A</code>).</td>
+            <td>Chọn video nền ➔ Bấm <b>🎵 Chọn file Audio từ máy</b> ➔ Bấm <b>🎵 Ghép Video Khớp 100% Độ Dài Audio</b>.</td>
+            <td>Lồng file thu âm truyện/tin tức vào chuỗi cảnh: hình ảnh tự cân chỉnh khớp khít tới từng phần mười giây với giọng đọc!</td>
+          </tr>
+          <tr>
+            <td><b>✂ 4. Cắt đầu/cuối hàng loạt</b></td>
+            <td>1 hoặc hàng chục video cần gọt đầu/đuôi.</td>
+            <td>Nhập số giây cắt ở <b>ĐẦU</b> (VD: <code>0.5</code>) và ở <b>CUỐI</b> (VD: <code>1.0</code>) ➔ Bấm <b>✂ Cắt Đầu / Cuối Toàn Bộ</b>.</td>
+            <td>Loại bỏ nhịp khựng đầu clip hoặc cắt bỏ intro/outro/watermark thừa của cả lô video chỉ bằng 1 cú nhấp chuột.</td>
+          </tr>
+          <tr>
+            <td><b>🕵️ 5. Clone Đối Thủ &amp; Chuyển Kiếp</b></td>
+            <td>Link YouTube/TikTok/Facebook/Douyin HOẶC file phụ đề <code>.SRT</code>.</td>
+            <td>Dán link bấm <b>📥 Tải &amp; Tách Phụ Đề</b> (hoặc chọn file <code>.SRT</code>) ➔ Chọn Style Lock ➔ Tích <i>✨ Dùng AI viết lại độc bản</i> ➔ Bấm <b>⚡ Chuyển SRT → Chuỗi Prompt Muse 10s</b> ➔ Đẩy vào Hàng đợi!</td>
+            <td>Chuyển hóa ý tưởng từ các video triệu view nước ngoài thành bộ phim hoạt hình/điện ảnh mới độc bản 100%.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- PHẦN 7: CÀI ĐẶT NÂNG CAO, HẠN MỨC NICK & CẬP NHẬT OTA v4.5.0 -->
+  <div class="section-block" id="phan-7">
+    <div class="section-title"><span class="step-badge hot">PHẦN 7 · MỚI v4.5.0</span> BẢNG CẤU HÌNH HẠN MỨC NICK, AI AUTO REWRITE, KIẾN TRÚC KÉP &amp; CẬP NHẬT OTA</div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:240px;">Khối Cài Đặt</th>
+            <th>Ý nghĩa &amp; Tác dụng</th>
+            <th>Khuyến nghị thiết lập tối ưu (Chuẩn v4.5.0)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>LIMIT Hạn Mức Video Trong 1 Ngày Của Các Nick</b><br><span class="tab-pill gold">Daily Quota Protection</span></td>
+            <td>Tự động đếm số video thành công hôm nay của từng nick Muse. Cứ đủ số video thành công trong ngày thì nick sẽ nghỉ ngơi đến 00:00 hôm sau, hệ thống tự động xoay sang nick khác để tiếp tục cày video.</td>
+            <td>
+              • Tích bật <b>☑ Bật giới hạn số video thành công / nick / ngày</b>.<br>
+              • Bấm nút chọn nhanh: <b>25 video</b> (Khuyên dùng chuẩn K94 để nick sống bền vĩnh viễn không bao giờ bị khóa hay quét spam).<br>
+              • Có thể linh hoạt chọn: <code>10</code>, <code>15</code>, <code>20</code>, <code>30</code>, <code>50</code>, <code>100 video</code> hoặc <em>Không giới hạn (Tắt)</em>.
+            </td>
+          </tr>
+          <tr>
+            <td><b>🤖 Tự Động Viết Lại Prompt Khi Muse Từ Chối</b><br><span class="tab-pill purple">AI Auto-Rewrite</span></td>
+            <td>Khi Muse AI từ chối tạo video hoặc báo an toàn/nhạy cảm, hệ thống tự động dùng AI viết lại prompt an toàn hơn mà giữ nguyên 100% bối cảnh, nhân vật và cốt truyện rồi tự gửi lại.</td>
+            <td>
+              • Tích bật <b>☑ Bật tính năng AI tự động viết lại prompt khi Muse báo từ chối</b>.<br>
+              • Nhà cung cấp: <b>Google Gemini</b> (Khuyên dùng · Tốc độ cao &amp; Miễn phí).<br>
+              • Model AI: <b>gemini-3-flash-preview</b> (Tốc độ phản hồi dưới 1 giây) hoặc <i>gemini-3.1-pro</i> / <i>gpt-4o-mini</i>.<br>
+              • Số lần viết lại tối đa / task: <b>3 lần</b> (mặc định an toàn). Toàn bộ API Key được mã hóa bằng Windows DPAPI an toàn tuyệt đối.
+            </td>
+          </tr>
+          <tr>
+            <td><b>🧪 Kiến Trúc Độc Lập Kép: Ổ H: &amp; Ổ I:</b><br><span class="tab-pill sky">Dual Studio Architecture</span></td>
+            <td>Tách rời hoàn toàn môi trường Bản Gốc sản xuất chính và Phim Trường thử nghiệm, chạy song song 2 port riêng biệt trên cùng 1 máy tính.</td>
+            <td>
+              • <b>Bản Gốc (Ổ H:):</b> Chạy trên <code>Port 5173</code>, thư mục xuất video mặc định <code>data/outputs</code>.<br>
+              • <b>Phim Trường Độc Lập (Ổ I:):</b> Chạy trên <code>Port 5273</code>, thư mục xuất video riêng biệt <code>I:\HHD_PhimTruong_XuatMedia\Videos</code>, dàn tài khoản Muse riêng biệt.<br>
+              • Cả hai mở đồng thời không bao giờ bị đụng port hay đè session cookie của nhau!
+            </td>
+          </tr>
+          <tr>
+            <td><b>🔑 Quản Lý Bản Quyền &amp; Gia Hạn Key K94</b></td>
+            <td>Hiển thị trực quan Mã Máy (<code>HWID</code>), tên gói bản quyền đang dùng và thời hạn; cho phép đổi Key mới hoặc nâng cấp gói Vĩnh Viễn ngay trong phần mềm.</td>
+            <td>Nhấp trực tiếp vào nhãn xanh lá trên thanh góc phải màn hình (hoặc nút <b>🔑 Đổi Key / Gia Hạn</b> trong <b>⚙ Cài đặt</b>) để sao chép Mã Máy hoặc dán Mã Kích Hoạt <code>K94PRO...</code>.</td>
+          </tr>
+          <tr>
+            <td><b>🔄 Cập Nhật Phiên Bản Ký Số Ed25519 (GitHub OTA)</b></td>
+            <td>Tự động nhận bản nâng cấp mới nhất trực tiếp từ GitHub Chính Hãng K94 Media, xác thực chữ ký số Ed25519 chống giả mạo và <b>giữ nguyên 100% Key bản quyền, Tài khoản Muse, Cookie, Proxy cùng mọi Dự án</b>.</td>
+            <td>
+              • <b>Trực tuyến 1-Click:</b> Bấm nút <b>🔄 Cập nhật</b> góc trên bên phải màn hình ➔ <b>🔍 Kiểm Tra Bản Mới Ngay</b> ➔ <b>⚡ Tải Về &amp; Nâng Cấp Ngay</b>.<br>
+              • <b>Chạy file .BAT cập nhật:</b> Nhấp đúp file <code>Cap_Nhat_Va_Loi_K94.bat</code> trong thư mục phần mềm để hệ thống tự động tải và áp dụng bản vá v4.5.0 mới nhất.
+            </td>
+          </tr>
+          <tr>
+            <td><b>🚀 Bộ Cài Đặt Tự Động Ra Desktop Chuẩn Windows</b></td>
+            <td>Tự động gỡ chặn bảo mật Windows SmartScreen cho các file thực thi và tạo phím tắt đẹp ngoài màn hình Desktop và Start Menu.</td>
+            <td>Chạy file <code>Cai_Dat_Ra_Man_Hinh_Desktop.bat</code> ➔ Hệ thống tự mở khóa trong 0.2 giây, tạo icon <b>HHD Muse AI Studio Pro - K94 Media</b> ngoài Desktop và tự khởi động phần mềm mượt mà.</td>
+          </tr>
+          <tr>
+            <td><b>🧹 Quản Lý Dung Lượng &amp; Dọn Rác 1-Click</b></td>
+            <td>Tự động dọn bộ đệm trung gian (<code>_clip_cache</code> / <code>_audio_chunks</code>) sau khi xuất MP4 tiết kiệm 60–80% ổ cứng.</td>
+            <td>Bấm <b>🧹 Dọn Sạch File Tạm 1-Click</b> khi muốn giải phóng ổ đĩa ngay (giữ nguyên 100% file MP4 thành phẩm).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- PHẦN 8: ĐỊNH DẠNG NHẬP COOKIE & BẢNG XỬ LÝ NHANH 10 TÌNH HUỐNG THỰC TẾ -->
+  <div class="section-block" id="phan-8">
+    <div class="section-title"><span class="step-badge">PHẦN 8</span> CÚ PHÁP COOKIE &amp; BẢNG XỬ LÝ NHANH CÁC TÌNH HUỐNG THƯỜNG GẶP</div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:270px;">Tình huống / Câu hỏi thường gặp</th>
+            <th>Nguyên nhân / Cú pháp chuẩn</th>
+            <th>Cách xử lý dứt điểm trong 10 giây</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>1. Nick Muse báo đã đạt hạn mức video hôm nay?</b></td>
+            <td>Nick đã hoàn thành đủ số video theo hạn mức đặt trong Cài đặt (VD: 25 video/ngày) để bảo vệ nick.</td>
+            <td>Hệ thống sẽ tự xoay tua sang nick khác để tiếp tục render. Nếu muốn nick này cày tiếp ngay mà không đợi đến 00:00, bạn vào <b>⚙ Cài đặt</b> bấm nút <b>♻ Mở nghỉ tất cả nick</b> hoặc chọn <i>Không giới hạn</i>.</td>
+          </tr>
+          <tr>
+            <td><b>2. Muốn mở đồng thời cả Bản Gốc (Ổ H:) và Phim Trường (Ổ I:)</b></td>
+            <td>Hai bản đã được cấu hình chạy trên 2 cổng mạng riêng biệt hoàn toàn.</td>
+            <td>Chạy file <code>Chay_HHD_Muse.bat</code> trên cả Ổ H: (cổng 5173) và Ổ I: (cổng 5273). Cả hai cửa sổ sẽ hoạt động độc lập, không xung đột port và lưu vào đúng ổ cứng của từng bản!</td>
+          </tr>
+          <tr>
+            <td><b>3. Nhân vật làm phim bị đổi nét mặt hoặc biến dạng qua các cảnh?</b></td>
+            <td>Do chưa có ảnh tham chiếu không gian 3D đầy đủ các góc của nhân vật.</td>
+            <td>Vào tab <b>👥 Kho Nhân Vật</b> ➔ Bấm <b>✨ Tự Tạo Ảnh 5 Góc Điện Ảnh</b> ➔ Sau khi có ảnh 5 góc, bấm nút <b>✨ Tự Gắn Ảnh Kho NV Vào Task Chờ</b> trên Hàng đợi video để Muse AI giữ trọn vẹn diện mạo và trang phục 100%!</td>
+          </tr>
+          <tr>
+            <td><b>4. Muse từ chối tạo cảnh vì nội dung hoặc từ khóa nhạy cảm?</b></td>
+            <td>Trong câu lệnh có từ ngữ va chạm bộ lọc kiểm duyệt của Muse AI.</td>
+            <td>Vào <b>⚙ Cài đặt</b> ➔ Tích bật <b>☑ Bật tính năng AI tự động viết lại prompt khi Muse báo từ chối</b> ➔ Điền Gemini API Key (miễn phí) ➔ AI sẽ tự động diễn đạt lại an toàn và gửi lại tự động tối đa 3 lần!</td>
+          </tr>
+          <tr>
+            <td><b>5. Quét link Shopee mở tab lên nhưng chưa thấy ảnh tự bay về HHD Muse?</b></td>
+            <td>Trình duyệt Chrome chưa gắn Tiện ích cầu nối <code>Tien_Ich_Chrome_HHD_Muse</code> (hoặc chưa bấm Tải lại sau khi nâng cấp).</td>
+            <td>Bấm nút xanh lá <b>🧩 Gắn Tiện Ích Tự Hút Ảnh</b> bên cột trái ➔ Vào <code>chrome://extensions</code> bật <b>Developer mode</b> ➔ <b>Load unpacked</b> thư mục <code>Tien_Ich_Chrome_HHD_Muse</code> (xong 1 lần là tự hút 100%!).</td>
+          </tr>
+          <tr>
+            <td><b>6. Bấm "🚀 Đăng TikTok" mở trang TikTok Studio lên nhưng chưa tự bơm Video?</b></td>
+            <td>Tiện ích Chrome trên máy đang ở bản cũ hoặc kênh TikTok trên Profile Chrome đó chưa đăng nhập.</td>
+            <td>Mở tab <code>chrome://extensions</code> trên Chrome ➔ Bấm biểu tượng <b>🔄 Tải lại (Reload)</b> trên thẻ Tiện ích HHD Muse ➔ Bấm lại nút <b>🚀 Đăng TikTok</b> là Video + Caption tự động nạp thẳng ngay!</td>
+          </tr>
+          <tr>
+            <td><b>7. Bấm "Cài Đặt Ra Màn Hình Desktop" bị báo lỗi dòng lệnh?</b></td>
+            <td>File .BAT bị lỗi kết thúc dòng kiểu Unix hoặc bị hệ thống chặn bảo mật.</td>
+            <td>Bản v4.5.0 đã chuẩn hóa 100% file <code>Cai_Dat_Ra_Man_Hinh_Desktop.bat</code> sang định dạng Windows CRLF và mở khóa SmartScreen tự động trong 0.2 giây. Bạn chỉ cần nhấp đúp là icon tự xuất hiện ngoài Desktop!</td>
+          </tr>
+          <tr>
+            <td><b>8. Cú pháp nạp hàng loạt tài khoản Muse mua sẵn</b></td>
+            <td>
+              Nhận tự động mọi định dạng trong cùng 1 file <code>.TXT</code>:<br>
+              1. <code>email@hotmail.com|matkhau|ma2fa|hatch_sess=...|</code><br>
+              2. <code>Ten_Nick_01|hatch_sess=...|ip:port:user:pass</code><br>
+              3. Chuỗi <code>hatch_sess=...</code> hoặc mảng JSON Cookie-Editor
+            </td>
+            <td>Vào <b>♙ Tài khoản</b> ➔ Bấm <b>🍪 Thêm Bằng Cookie / Nhập File Hàng Loạt</b> ➔ Chọn file <code>.TXT</code> và bấm Thêm (Tool chỉ trích lưu Cookie, không lưu mật khẩu).</td>
+          </tr>
+          <tr>
+            <td><b>9. Muốn mang dàn tài khoản Muse đang sống sang máy tính khác</b></td>
+            <td>Sao lưu toàn bộ phiên đăng nhập sống ra 1 tệp duy nhất để dự phòng hoặc chuyển máy.</td>
+            <td>Tại tab <b>♙ Tài khoản</b> ➔ Bấm nút <b>📤 Xuất Cookie Sống</b> trên thanh công cụ để tải file <code>.TXT</code> định dạng chuẩn <code>tên|cookie|proxy</code>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Tìm kiếm lọc nhanh các dòng trong bảng HDSD
+  document.getElementById("guide-search").addEventListener("input", function () {
+    const q = this.value.trim().toLowerCase();
+    document.querySelectorAll(".section-block").forEach(function (sec) {
+      let visibleCount = 0;
+      sec.querySelectorAll("tbody tr").forEach(function (tr) {
+        const match = !q || tr.textContent.toLowerCase().includes(q);
+        tr.style.display = match ? "" : "none";
+        if (match) visibleCount++;
+      });
+      sec.style.display = !q || visibleCount > 0 ? "" : "none";
+    });
+  });
+</script>
+</body>
+</html>

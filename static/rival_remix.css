@@ -1,0 +1,550 @@
+/* ==========================================================================
+   HHD Muse AI Studio Pro v4.1 — Rival Remix Studio Pro Stylesheet
+   Xưởng Nhân Bản & Chuyển Kiếp Đối Thủ (Giai đoạn 1 + Giai đoạn 2 Khép Kín)
+   ========================================================================== */
+
+/* Mở khóa thanh trượt dọc (Scrollbar) toàn diện để kéo lên xuống xem hết 100% tính năng */
+#view-rival-remix.page:not(.hidden),
+#view-style-bank.page:not(.hidden),
+#view-automovie.page:not(.hidden),
+#view-voice-slide.page:not(.hidden),
+#view-lipsync.page:not(.hidden),
+#view-postprod.page:not(.hidden),
+#view-film.page:not(.hidden),
+#view-accounts.page:not(.hidden),
+#view-proxies.page:not(.hidden),
+#view-settings.page:not(.hidden) {
+  display: block !important;
+  height: calc(100vh - 48px) !important;
+  max-height: calc(100vh - 48px) !important;
+  overflow-y: scroll !important;
+  overflow-x: hidden !important;
+  padding: 12px 18px 72px 16px !important;
+  scroll-behavior: smooth;
+  scrollbar-width: auto;
+  scrollbar-color: #38bdf8 rgba(9, 14, 24, 0.92);
+}
+
+#view-style-bank .work-grid,
+#view-automovie .work-grid,
+#view-voice-slide .work-grid,
+#view-lipsync .work-grid,
+#view-postprod .work-grid,
+#view-film .work-grid {
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+  align-items: start !important;
+  margin-top: 12px;
+}
+
+#view-style-bank .card.composer,
+#view-style-bank .card.queue,
+#view-automovie .card.composer,
+#view-automovie .card.queue,
+#view-voice-slide .card.composer,
+#view-voice-slide .card.queue,
+#view-lipsync .card.composer,
+#view-lipsync .card.queue,
+#view-postprod .card.composer,
+#view-postprod .card.queue,
+#view-film .card.composer,
+#view-film .card.queue {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+#view-lipsync .hidden,
+#view-voice-slide .hidden,
+#view-rival-remix .hidden {
+  display: none !important;
+}
+
+/* Cho phép cuộn mượt cột thiết lập bên trái ở tab Tạo Video / Tạo Ảnh / Chạy theo Set */
+#view-video .card.composer,
+#view-image .card.composer,
+#view-video-sets .card.composer {
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding-bottom: 28px !important;
+}
+
+/* Thiết kế Thanh Trượt Dọc (Scrollbar) rộng 12px nổi bật, cực dễ nắm kéo lên xuống */
+main .page::-webkit-scrollbar,
+.sidebar::-webkit-scrollbar,
+.card.composer::-webkit-scrollbar,
+.card.queue::-webkit-scrollbar,
+.table-wrap::-webkit-scrollbar,
+.hhd-style-grid::-webkit-scrollbar,
+.rr-beat-list::-webkit-scrollbar,
+.rr-filmstrip::-webkit-scrollbar,
+#rr-out-scenes::-webkit-scrollbar {
+  width: 12px;
+  height: 10px;
+}
+
+main .page::-webkit-scrollbar-track,
+.sidebar::-webkit-scrollbar-track,
+.card.composer::-webkit-scrollbar-track,
+.card.queue::-webkit-scrollbar-track,
+.table-wrap::-webkit-scrollbar-track,
+.hhd-style-grid::-webkit-scrollbar-track,
+.rr-beat-list::-webkit-scrollbar-track,
+.rr-filmstrip::-webkit-scrollbar-track,
+#rr-out-scenes::-webkit-scrollbar-track {
+  background: rgba(9, 14, 24, 0.92);
+  border-left: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 8px;
+}
+
+main .page::-webkit-scrollbar-thumb,
+.sidebar::-webkit-scrollbar-thumb,
+.card.composer::-webkit-scrollbar-thumb,
+.card.queue::-webkit-scrollbar-thumb,
+.table-wrap::-webkit-scrollbar-thumb,
+.hhd-style-grid::-webkit-scrollbar-thumb,
+.rr-beat-list::-webkit-scrollbar-thumb,
+.rr-filmstrip::-webkit-scrollbar-thumb,
+#rr-out-scenes::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #38bdf8, #6366f1);
+  border-radius: 999px;
+  border: 2px solid rgba(9, 14, 24, 0.9);
+  min-height: 44px;
+}
+
+main .page::-webkit-scrollbar-thumb:hover,
+.sidebar::-webkit-scrollbar-thumb:hover,
+.card.composer::-webkit-scrollbar-thumb:hover,
+.card.queue::-webkit-scrollbar-thumb:hover,
+.table-wrap::-webkit-scrollbar-thumb:hover,
+.hhd-style-grid::-webkit-scrollbar-thumb:hover,
+.rr-beat-list::-webkit-scrollbar-thumb:hover,
+.rr-filmstrip::-webkit-scrollbar-thumb:hover,
+#rr-out-scenes::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #67e8f9, #a855f7);
+}
+
+.rr-quick-jump-bar {
+  position: sticky;
+  top: 0;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: rgba(11, 17, 28, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.rr-jump-btn {
+  background: rgba(30, 41, 59, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  color: #e2e8f0;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.rr-jump-btn:hover {
+  border-color: #38bdf8;
+  color: #ffffff;
+  background: rgba(14, 165, 233, 0.22);
+}
+
+.rr-layout {
+  display: grid;
+  grid-template-columns: minmax(420px, 1fr) minmax(460px, 1.15fr);
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 1180px) {
+  .rr-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.rr-source-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.rr-source-tab {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 9px;
+  padding: 9px 10px;
+  color: #cbd5e1;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.16s ease;
+}
+
+.rr-source-tab:hover {
+  border-color: rgba(56, 189, 248, 0.55);
+  color: #f8fafc;
+}
+
+.rr-source-tab.active {
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.24), rgba(168, 85, 247, 0.2));
+  border-color: #38bdf8;
+  color: #ffffff;
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.22);
+}
+
+.rr-dropzone {
+  border: 1.5px dashed rgba(56, 189, 248, 0.45);
+  border-radius: 10px;
+  padding: 18px 14px;
+  text-align: center;
+  background: rgba(15, 23, 42, 0.55);
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.rr-dropzone:hover {
+  border-color: #38bdf8;
+  background: rgba(14, 165, 233, 0.1);
+}
+
+.rr-filmstrip {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 8px 4px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: rgba(9, 14, 23, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.rr-kf-item {
+  position: relative;
+  flex: 0 0 108px;
+  height: 76px;
+  border-radius: 7px;
+  overflow: hidden;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  cursor: zoom-in;
+  background: #020617;
+}
+
+.rr-kf-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.rr-kf-time {
+  position: absolute;
+  bottom: 3px;
+  right: 4px;
+  background: rgba(2, 6, 23, 0.86);
+  color: #38bdf8;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+.rr-xray-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.rr-xray-box {
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 9px;
+  padding: 9px 11px;
+}
+
+.rr-xray-box strong {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #fbbf24;
+  margin-bottom: 4px;
+}
+
+.rr-xray-box p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #e2e8f0;
+}
+
+.rr-mode-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 8px 0 12px 0;
+}
+
+.rr-mode-card {
+  background: rgba(15, 23, 42, 0.72);
+  border: 1.5px solid rgba(148, 163, 184, 0.22);
+  border-radius: 10px;
+  padding: 10px 11px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  color: #e2e8f0;
+}
+
+.rr-mode-card:hover {
+  border-color: rgba(168, 85, 247, 0.55);
+}
+
+.rr-mode-card.active {
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.22), rgba(16, 185, 129, 0.16));
+  border-color: #a855f7;
+  box-shadow: 0 0 14px rgba(168, 85, 247, 0.22);
+}
+
+.rr-mode-card strong {
+  display: block;
+  font-size: 12px;
+  color: #f8fafc;
+  margin-bottom: 3px;
+}
+
+.rr-mode-card small {
+  display: block;
+  font-size: 11px;
+  color: #94a3b8;
+  line-height: 1.38;
+}
+
+.rr-map-row {
+  display: grid;
+  grid-template-columns: 1fr auto minmax(185px, 1.15fr) auto;
+  gap: 7px;
+  align-items: center;
+  padding: 7px 9px;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+
+.rr-map-row select {
+  margin: 0;
+  font-size: 12px;
+  padding: 5px 8px;
+}
+
+.rr-beat-list {
+  max-height: 185px;
+  overflow-y: auto;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 8px;
+  padding: 6px;
+  background: rgba(9, 14, 23, 0.65);
+}
+
+.rr-beat-item {
+  padding: 6px 8px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+  font-size: 11.5px;
+  line-height: 1.42;
+}
+
+.rr-beat-item:last-child {
+  border-bottom: none;
+}
+
+.rr-scene-card {
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid rgba(52, 211, 153, 0.28);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 9px;
+}
+
+.rr-scene-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.rr-reproduce-box {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(14, 165, 233, 0.12), rgba(168, 85, 247, 0.12));
+  border: 1.5px solid rgba(52, 211, 153, 0.45);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.rr-hook-pill {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 7px 10px;
+  margin-bottom: 5px;
+  border-radius: 7px;
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(250, 204, 21, 0.32);
+  color: #fef08a;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.rr-hook-pill:hover {
+  border-color: #facc15;
+  background: rgba(250, 204, 21, 0.12);
+}
+
+.rr-history-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  background: rgba(30, 41, 59, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  color: #cbd5e1;
+  cursor: pointer;
+}
+
+.rr-history-chip:hover,
+.rr-history-chip.active {
+  border-color: #38bdf8;
+  color: #ffffff;
+  background: rgba(14, 165, 233, 0.22);
+}
+
+
+/* ==========================================================================
+   KHUNG SIÊU TỐC 1-CLICK RA VIDEO TỰ ĐỘNG TỪ A-Z (AUTO-PILOT 5 CHẶNG)
+   ========================================================================== */
+.rr-autopilot-box {
+  margin-top: 12px;
+  padding: 13px 14px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(245, 158, 11, 0.13), rgba(16, 185, 129, 0.13), rgba(15, 23, 42, 0.92));
+  border: 1.5px solid rgba(250, 204, 21, 0.48);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
+}
+
+.rr-ap-bar-bg {
+  width: 100%;
+  height: 9px;
+  border-radius: 999px;
+  background: rgba(2, 6, 23, 0.85);
+  overflow: hidden;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.rr-ap-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #f59e0b, #10b981, #38bdf8);
+  border-radius: 999px;
+  transition: width 0.35s ease;
+}
+
+.rr-ap-stages {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+  margin-top: 7px;
+}
+
+.rr-ap-stages span {
+  text-align: center;
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 4px 3px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  color: #64748b;
+}
+
+.rr-ap-stages span.done {
+  background: rgba(16, 185, 129, 0.2);
+  border-color: rgba(52, 211, 153, 0.55);
+  color: #6ee7b7;
+}
+
+.rr-ap-stages span.active {
+  background: rgba(245, 158, 11, 0.24);
+  border-color: #fbbf24;
+  color: #fef08a;
+  box-shadow: 0 0 10px rgba(251, 191, 36, 0.25);
+}
+
+.rr-ap-assets {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 9px;
+}
+
+.rr-ap-asset-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.32);
+  min-width: 175px;
+}
+
+.rr-ap-asset-card img {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid rgba(250, 204, 21, 0.5);
+  cursor: zoom-in;
+}
+.rr-output-toggles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 0 10px;
+}
+.rr-feature-toggle {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 48px;
+  padding: 8px 10px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 9px;
+  background: rgba(15, 23, 42, 0.72);
+  cursor: pointer;
+}
+.rr-feature-toggle:has(input:checked) {
+  border-color: rgba(52, 211, 153, 0.62);
+  background: rgba(16, 185, 129, 0.12);
+}
+.rr-feature-toggle input { width: 18px; height: 18px; accent-color: #10b981; }
+.rr-feature-toggle span { display: flex; flex-direction: column; gap: 2px; }
+.rr-feature-toggle strong { color: #f8fafc; font-size: 12.5px; }
+.rr-feature-toggle small { color: #94a3b8; font-size: 10.5px; }
+.rr-feature-disabled { opacity: 0.5; }
+@media (max-width: 780px) { .rr-output-toggles { grid-template-columns: 1fr; } }

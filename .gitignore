@@ -1,0 +1,17 @@
+# Local runtime and generated state
+runtime/
+ffmpeg/
+pro_engine/
+data/
+__pycache__/
+*.py[cod]
+*.pyd
+*.exe
+*.dll
+*.log
+*.bak*
+.env
+
+# Generated decoder/debug artifacts
+decoded_*.json
+scratch_*.js
