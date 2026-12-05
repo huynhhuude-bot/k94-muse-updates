@@ -1276,9 +1276,9 @@ def install_muse_driver_patches() -> None:
                     bat_path = os.path.join(bat_dir, f"open_{account_id}.bat")
 
                     launch_args = [
-                        f'"{real_browser_exe}"',
+                        real_browser_exe,
                         f'--remote-debugging-port={cdp_port}',
-                        f'--user-data-dir="{profile_dir}"',
+                        f'--user-data-dir={profile_dir}',
                         '--no-first-run',
                         '--no-default-browser-check',
                         '--disable-blink-features=AutomationControlled',
@@ -1288,17 +1288,19 @@ def install_muse_driver_patches() -> None:
                     if pw_proxy and isinstance(pw_proxy, dict):
                         server = pw_proxy.get("server") or ""
                         if server:
-                            launch_args.append(f'--proxy-server="{server}"')
-                    launch_args.append(f'"{MUSE_HOME_URL}"')
+                            launch_args.append(f'--proxy-server={server}')
+                    launch_args.append(MUSE_HOME_URL)
 
                     with open(bat_path, "w", encoding="utf-8") as bf:
                         bf.write("@echo off\r\n" + " ".join(launch_args) + "\r\n")
 
                     try:
-                        cmd_create = f'schtasks /create /tn "{tn}" /tr "\"{bat_path}\"" /sc once /st 00:00 /f /it'
-                        res_c = subprocess.run(cmd_create, shell=True, capture_output=True, text=True)
+                        res_c = subprocess.run(
+                            ["schtasks", "/create", "/tn", tn, "/tr", f'"{bat_path}"', "/sc", "once", "/st", "00:00", "/f", "/it"],
+                            capture_output=True, text=True,
+                        )
                         if res_c.returncode == 0:
-                            subprocess.run(f'schtasks /run /tn "{tn}"', shell=True, capture_output=True)
+                            subprocess.run(["schtasks", "/run", "/tn", tn], capture_output=True, text=True)
                             sch_created = True
                     except Exception:
                         sch_created = False
@@ -1311,7 +1313,7 @@ def install_muse_driver_patches() -> None:
                                 si.lpDesktop = r"WinSta0\Default"
                             except Exception:
                                 si = None
-                        browser_proc = subprocess.Popen(" ".join(launch_args), shell=True, startupinfo=si)
+                        browser_proc = subprocess.Popen(launch_args, startupinfo=si)
 
                     with sync_playwright() as p:
                         for _ in range(40):
@@ -1511,7 +1513,7 @@ def install_muse_driver_patches() -> None:
 
                 if sch_created and tn:
                     try:
-                        subprocess.run(f'schtasks /delete /tn "{tn}" /f', shell=True, capture_output=True)
+                        subprocess.run(["schtasks", "/delete", "/tn", tn, "/f"], capture_output=True, text=True)
                     except Exception:
                         pass
 

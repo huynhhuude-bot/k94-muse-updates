@@ -2334,7 +2334,7 @@ def register_hhd_extensions(app: FastAPI) -> None:
             except Exception:
                 pass
             try:
-                subprocess.Popen(f'cmd /c start "" "{folder_str}"', shell=True)
+                subprocess.Popen(["explorer.exe", folder_str])
                 return {"ok": True, "message": f"Đã mở thư mục: {folder.name}"}
             except Exception:
                 pass
