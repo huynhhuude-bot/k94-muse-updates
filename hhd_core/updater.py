@@ -41,6 +41,15 @@ _K94_UPDATE_PUB_B64 = "i4B103d2whJlGDqBe7QqF_tKjnHrGBqZeovjza9maNA"
 _UPDATER_CFG_FILE: Path = DATA_DIR / "k94_updater_config.json"
 _CREATE_NO_WINDOW = subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0
 _upd_lock = threading.RLock()
+_UPDATE_HOST_ALLOWLIST = {
+    "github.com",
+    "raw.githubusercontent.com",
+    "githubusercontent.com",
+    "drive.google.com",
+    "drive.usercontent.google.com",
+    "dropbox.com",
+    "www.dropbox.com",
+}
 
 
 def _read_json(path: Path, default: Any) -> Any:
@@ -75,6 +84,9 @@ def validate_public_download_url(value: str) -> str:
         raise HTTPException(status_code=400, detail="Không phân giải được tên miền máy chủ.") from exc
     if any(not ipaddress.ip_address(address).is_global for address in addresses):
         raise HTTPException(status_code=400, detail="Không cho phép URL localhost, mạng nội bộ hoặc địa chỉ riêng.")
+    host = parsed.hostname.lower().rstrip(".")
+    if not any(host == allowed or host.endswith("." + allowed) for allowed in _UPDATE_HOST_ALLOWLIST):
+        raise HTTPException(status_code=400, detail="Update URL khong nam trong danh sach kho phat hanh duoc phe duyet.")
     return value
 
 
@@ -158,6 +170,9 @@ def verify_and_install_k94patch_bytes(patch_bytes: bytes, app_root: Optional[Pat
     meta_bytes = patch_bytes[72 : 72 + meta_len]
     zip_bytes = patch_bytes[72 + meta_len :]
     meta = json.loads(meta_bytes.decode("utf-8"))
+    incoming_version = parse_semver_tuple(str(meta.get("version") or "0.0.0"))
+    if incoming_version < parse_semver_tuple(get_app_version()) and not bool(meta.get("allow_downgrade", False)):
+        raise ValueError("Goi update cu hon phien ban hien tai; da chan downgrade de tranh ghi de sai phien.")
 
     expected_sha = str(meta.get("sha256_zip") or "").strip().lower()
     if expected_sha and hashlib.sha256(zip_bytes).hexdigest().lower() != expected_sha:
